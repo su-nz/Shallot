@@ -32,7 +32,7 @@ It polls the Tor consensus page on a schedule (default: every 10 minutes), compa
 sudo apt update
 sudo apt install -y python3 python3-venv python3-pip tmux
 
-git clone <your-repository-url>
+git clone https://github.com/su-nz/Shallot
 cd Shallot
 
 python3 -m venv .venv
