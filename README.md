@@ -26,6 +26,46 @@ It polls the Tor consensus page on a schedule (default: every 10 minutes), compa
 - A Discord bot token
 - A Discord channel ID where the bot can post
 
+## Discord Bot Setup
+
+Follow these steps to create a bot and add it to your Discord server.
+
+### 1. Create a Bot on Discord Developer Portal
+
+1. Go to [Discord Developer Portal](https://discord.com/developers/applications).
+2. Click "New Application", give it a name (e.g., "Shallot").
+3. Go to the "Bot" tab on the left.
+4. Click "Add Bot".
+5. Under TOKEN, click "Copy" to copy your bot token.
+6. Save this token in a safe place (you'll need it for .env).
+
+### 2. Set Bot Permissions
+
+Still in the Developer Portal, under your bot:
+
+1. Go to "OAuth2" → "URL Generator".
+2. Under "SCOPES", select:
+   - `bot`
+3. Under "PERMISSIONS", select:
+   - `Send Messages`
+   - `View Channels`
+4. Copy the generated URL at the bottom.
+
+### 3. Invite Bot to Your Server
+
+1. Paste the URL you just copied into your browser.
+2. Select the Discord server where you want to add the bot.
+3. Click "Authorize".
+4. Complete the CAPTCHA.
+
+The bot should now appear in your server's member list (offline until you start it).
+
+### 4. Get Your Channel ID
+
+1. Enable Developer Mode in Discord (User Settings → Advanced → Developer Mode).
+2. Right-click the channel where you want alerts → "Copy Channel ID".
+3. Save this ID for .env setup.
+
 ## Quick Start (Ubuntu 24.04)
 
 ```bash

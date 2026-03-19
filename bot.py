@@ -180,6 +180,7 @@ def build_alert_messages(
 class ConsensusFlagMonitor(discord.Client):
     def __init__(self, config: Config) -> None:
         intents = discord.Intents.none()
+        intents.guilds = True  # Required to access channels in servers
         super().__init__(intents=intents)
         self.config = config
         self.channel: discord.abc.Messageable | None = None
