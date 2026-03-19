@@ -111,6 +111,25 @@ python bot.py
 
 On startup, the bot announces monitor activation, initializes a baseline snapshot, then sends alerts only when known-flags data changes.
 
+### Verify the Bot is Working
+
+After starting the bot, you should see in your Discord channel:
+
+1. **First message**: "監控已啟動，將每 10 分鐘檢查 Tor consensus known-flags。"  
+   (Meaning: "Monitor activated, will check every 10 minutes...")
+2. **Second message**: "已建立初始 baseline，後續若有 known-flags 變更會通知。"  
+   (Meaning: "Initial baseline established, alerts will follow on any changes.")
+
+If you see these messages, the bot is running correctly.
+
+**Common issues on startup:**
+
+| Issue | Solution |
+| --- | --- |
+| Bot appears offline in Discord | Check DISCORD_TOKEN is correct and enabled in Developer Portal |
+| No messages in channel | Verify DISCORD_CHANNEL_ID is correct (must be integer) and bot has Send Messages permission |
+| Timeout errors in logs | Check network connectivity and REQUEST_TIMEOUT_SECONDS value |
+
 ## tmux Deployment Guide (Recommended)
 
 tmux keeps the bot running after you disconnect from SSH.
