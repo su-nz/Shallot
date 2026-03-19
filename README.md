@@ -1,0 +1,151 @@
+# Shallot: Tor Consensus Flag Watcher for Discord
+
+Shallot is a lightweight Discord bot that monitors Tor consensus health data and sends alerts when any known-flags value changes.
+
+It polls the Tor consensus page on a schedule (default: every 10 minutes), compares the latest snapshot against the previous baseline, and posts a message only when there is a real change.
+
+## Why this project
+
+- Detects known-flags changes automatically
+- Avoids noisy messages by alerting only on diffs
+- Designed for simple self-hosting on Ubuntu servers
+- Open-source friendly structure and configuration
+
+## How it works
+
+1. Fetches the HTML page from consensus-health.torproject.org.
+2. Parses the Known flags table.
+3. Builds a snapshot of authority -> flags.
+4. Compares with the previous snapshot.
+5. Sends a Discord alert when any authority or flag set changes.
+
+## Requirements
+
+- Ubuntu Server 24.04 LTS
+- Python 3.10+
+- A Discord bot token
+- A Discord channel ID where the bot can post
+
+## Quick Start (Ubuntu 24.04)
+
+```bash
+sudo apt update
+sudo apt install -y python3 python3-venv python3-pip tmux
+
+git clone <your-repository-url>
+cd Shallot
+
+python3 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+Create environment file:
+
+```bash
+cp .env.example .env
+nano .env
+```
+
+Set values in .env:
+
+- DISCORD_TOKEN: your bot token
+- DISCORD_CHANNEL_ID: target channel ID (integer)
+- CHECK_INTERVAL_MINUTES: polling interval, default 10
+- REQUEST_TIMEOUT_SECONDS: HTTP timeout, default 30
+
+## Discord Permissions
+
+Make sure the bot has at least:
+
+- View Channel
+- Send Messages
+
+## Run the Bot
+
+```bash
+source .venv/bin/activate
+python bot.py
+```
+
+On startup, the bot announces monitor activation, initializes a baseline snapshot, then sends alerts only when known-flags data changes.
+
+## tmux Deployment Guide (Recommended)
+
+tmux keeps the bot running after you disconnect from SSH.
+
+Create a tmux session:
+
+```bash
+tmux new -s shallot
+```
+
+Inside tmux, start the bot:
+
+```bash
+cd ~/Shallot
+source .venv/bin/activate
+python bot.py
+```
+
+Detach from tmux (bot keeps running):
+
+```bash
+Ctrl+b then d
+```
+
+List sessions:
+
+```bash
+tmux ls
+```
+
+Re-attach:
+
+```bash
+tmux attach -t shallot
+```
+
+Stop the bot:
+
+1. Re-attach to session.
+2. Press Ctrl+c in the bot process.
+3. Exit shell or close the session.
+
+Kill session directly (if needed):
+
+```bash
+tmux kill-session -t shallot
+```
+
+## Operations Interface (Cheat Sheet)
+
+Use this minimal operator workflow in production.
+
+| Action | Command |
+| --- | --- |
+| Install dependencies | sudo apt install -y python3 python3-venv python3-pip tmux |
+| Activate virtualenv | source .venv/bin/activate |
+| Run bot foreground | python bot.py |
+| Run bot in tmux | tmux new -s shallot |
+| Detach from tmux | Ctrl+b then d |
+| Reconnect to tmux | tmux attach -t shallot |
+| List tmux sessions | tmux ls |
+| Stop tmux session | tmux kill-session -t shallot |
+
+## Configuration Reference
+
+| Variable | Required | Default | Description |
+| --- | --- | --- | --- |
+| DISCORD_TOKEN | Yes | - | Discord bot token |
+| DISCORD_CHANNEL_ID | Yes | - | Channel ID to send alerts |
+| CHECK_INTERVAL_MINUTES | No | 10 | Polling interval in minutes |
+| REQUEST_TIMEOUT_SECONDS | No | 30 | HTTP timeout per check |
+
+## Open Source Notes
+
+- Keep secrets out of version control (.env should stay local).
+- Add a LICENSE file before public release.
+- Consider adding a SECURITY.md policy if you accept vulnerability reports.
+- Pull requests are welcome once contribution rules are defined.
