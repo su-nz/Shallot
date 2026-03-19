@@ -142,10 +142,3 @@ Use this minimal operator workflow in production.
 | DISCORD_CHANNEL_ID | Yes | - | Channel ID to send alerts |
 | CHECK_INTERVAL_MINUTES | No | 10 | Polling interval in minutes |
 | REQUEST_TIMEOUT_SECONDS | No | 30 | HTTP timeout per check |
-
-## Open Source Notes
-
-- Keep secrets out of version control (.env should stay local).
-- Add a LICENSE file before public release.
-- Consider adding a SECURITY.md policy if you accept vulnerability reports.
-- Pull requests are welcome once contribution rules are defined.
