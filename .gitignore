@@ -1,2 +1,6 @@
 .env
 relay-indexes.txt
+shallot_state.json
+shallot_state.json.tmp
+__pycache__/
+.venv/

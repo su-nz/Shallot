@@ -1,0 +1,2495 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+  <head>
+    <title>Consensus health</title>
+    <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+    <link href="stylesheet-ltr.css" type="text/css" rel="stylesheet">
+    <link href="favicon.ico" type="image/x-icon" rel="shortcut icon">
+  </head>
+  <body>
+  <style>
+    tr:nth-child(2n) {
+      background-color:#eeeeee;
+    }
+    .oiv, a.oiv {
+      color:red;
+    }
+    .oic {
+      color:gray;
+      text-decoration:line-through;
+    }
+    .oict {
+      opacity:0;
+      font-size:0;
+    }
+    .ic {
+      color:blue;
+    }
+    .tbl-hdr {
+      height:3em;
+      vertical-align:bottom;
+    }
+    #relay-list td {
+      white-space:pre;
+    }
+    #ipv6stats-tbl td span {
+      font-size: smaller;
+    }
+  </style>
+    <div class="center">
+      <div class="main-column">
+        <h2>Consensus Health</h2>
+        <br>
+        <p>This page shows statistics about the current consensus and votes to facilitate debugging of the directory consensus process.</p>
+<br>
+
+
+ <!-- ================================================================= --><a name="validafter">
+<h3><a href="#validafter" class="anchor">Valid-after time</a></h3>
+<br>
+<p>Consensus was published 2026-03-19 05:00:00 UTC. <i>Note that it takes up to 15 minutes to learn about new consensus and votes and process them.</i></p>
+<p>Unusual Authorities:</p>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="640">
+  </colgroup>
+  <tr>
+    <td>tor26</td>
+    <td>2026-03-19 04:00:00</td>  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="signatures">
+<h3><a href="#signatures" class="anchor">Signatures</a></h3>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="640">
+  </colgroup>
+  <tr>
+    <td>moria1</td>
+    <td><a href="http://128.31.0.39:9231/tor/status-vote/current/consensus">consensus</a> (<a href="http://128.31.0.39:9231/tor/status-vote/current/consensus-microdesc">microdesc</a>) <a href="http://128.31.0.39:9231/tor/status-vote/current/authority">vote</a> <a href="http://128.31.0.39:9231/tor/server/all">descriptors</a> <a href="http://128.31.0.39:9231/tor/status-vote/next/bandwidth">bandwidth file</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td><a href="http://217.196.147.77:80/tor/status-vote/current/consensus">consensus</a> (<a href="http://217.196.147.77:80/tor/status-vote/current/consensus-microdesc">microdesc</a>) <a href="http://217.196.147.77:80/tor/status-vote/current/authority">vote</a> <a href="http://217.196.147.77:80/tor/server/all">descriptors</a> <a href="http://217.196.147.77:80/tor/status-vote/next/bandwidth">bandwidth file</a></td>
+    <td class="oiv">Missing Signature! Valid-after time of auth's displayed consensus: 2026-03-19 04:00:00</td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td><a href="http://45.66.35.11:80/tor/status-vote/current/consensus">consensus</a> (<a href="http://45.66.35.11:80/tor/status-vote/current/consensus-microdesc">microdesc</a>) <a href="http://45.66.35.11:80/tor/status-vote/current/authority">vote</a> <a href="http://45.66.35.11:80/tor/server/all">descriptors</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td><a href="http://131.188.40.189:80/tor/status-vote/current/consensus">consensus</a> (<a href="http://131.188.40.189:80/tor/status-vote/current/consensus-microdesc">microdesc</a>) <a href="http://131.188.40.189:80/tor/status-vote/current/authority">vote</a> <a href="http://131.188.40.189:80/tor/server/all">descriptors</a> <a href="http://131.188.40.189:80/tor/status-vote/next/bandwidth">bandwidth file</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td><a href="http://193.23.244.244:80/tor/status-vote/current/consensus">consensus</a> (<a href="http://193.23.244.244:80/tor/status-vote/current/consensus-microdesc">microdesc</a>) <a href="http://193.23.244.244:80/tor/status-vote/current/authority">vote</a> <a href="http://193.23.244.244:80/tor/server/all">descriptors</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td><a href="http://171.25.193.9:443/tor/status-vote/current/consensus">consensus</a> (<a href="http://171.25.193.9:443/tor/status-vote/current/consensus-microdesc">microdesc</a>) <a href="http://171.25.193.9:443/tor/status-vote/current/authority">vote</a> <a href="http://171.25.193.9:443/tor/server/all">descriptors</a> <a href="http://171.25.193.9:443/tor/status-vote/next/bandwidth">bandwidth file</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td><a href="http://199.58.81.140:80/tor/status-vote/current/consensus">consensus</a> (<a href="http://199.58.81.140:80/tor/status-vote/current/consensus-microdesc">microdesc</a>) <a href="http://199.58.81.140:80/tor/status-vote/current/authority">vote</a> <a href="http://199.58.81.140:80/tor/server/all">descriptors</a> <a href="http://199.58.81.140:80/tor/status-vote/next/bandwidth">bandwidth file</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td><a href="http://204.13.164.118:80/tor/status-vote/current/consensus">consensus</a> (<a href="http://204.13.164.118:80/tor/status-vote/current/consensus-microdesc">microdesc</a>) <a href="http://204.13.164.118:80/tor/status-vote/current/authority">vote</a> <a href="http://204.13.164.118:80/tor/server/all">descriptors</a> <a href="http://204.13.164.118:80/tor/status-vote/next/bandwidth">bandwidth file</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td><a href="http://216.218.219.41:80/tor/status-vote/current/consensus">consensus</a> (<a href="http://216.218.219.41:80/tor/status-vote/current/consensus-microdesc">microdesc</a>) <a href="http://216.218.219.41:80/tor/status-vote/current/authority">vote</a> <a href="http://216.218.219.41:80/tor/server/all">descriptors</a> <a href="http://216.218.219.41:80/tor/status-vote/next/bandwidth">bandwidth file</a></td>
+    <td></td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="knownflags">
+<h3><a href="#knownflags" class="anchor">Known flags</a></h3>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="640">
+  </colgroup>
+  <tr>
+    <td>moria1</td>
+    <td>known-flags Authority BadExit Exit Fast Guard HSDir MiddleOnly Running Stable StaleDesc Sybil V2Dir Valid ReachableIPv6 NoIPv6Consensus FallbackDir Unmeasured DescriptorMismatch</td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>known-flags Authority BadExit Exit Fast Guard HSDir MiddleOnly Running Stable StaleDesc Sybil V2Dir Valid ReachableIPv6 NoIPv6Consensus FallbackDir Unmeasured DescriptorMismatch</td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td>known-flags Authority Exit Fast Guard HSDir MiddleOnly Running Stable StaleDesc Sybil V2Dir Valid ReachableIPv6 NoIPv6Consensus FallbackDir Unmeasured DescriptorMismatch</td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>known-flags Authority BadExit Exit Fast Guard HSDir MiddleOnly Running Stable StaleDesc Sybil V2Dir Valid ReachableIPv6 NoIPv6Consensus FallbackDir Unmeasured DescriptorMismatch</td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td>known-flags Authority Exit Fast Guard HSDir MiddleOnly Running Stable StaleDesc Sybil V2Dir Valid ReachableIPv6 NoIPv6Consensus FallbackDir Unmeasured DescriptorMismatch</td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>known-flags Authority Exit Fast Guard HSDir MiddleOnly Running Stable StaleDesc Sybil V2Dir Valid ReachableIPv6 NoIPv6Consensus FallbackDir Unmeasured DescriptorMismatch</td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td>known-flags Authority BadExit Exit Fast Guard HSDir MiddleOnly Running Stable StaleDesc Sybil V2Dir Valid FallbackDir Unmeasured DescriptorMismatch</td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>known-flags Authority Exit Fast Guard HSDir MiddleOnly Running Stable StaleDesc Sybil V2Dir Valid ReachableIPv6 NoIPv6Consensus FallbackDir Unmeasured DescriptorMismatch</td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td>known-flags Authority BadExit Exit Fast Guard HSDir MiddleOnly Running Stable StaleDesc Sybil V2Dir Valid ReachableIPv6 NoIPv6Consensus FallbackDir Unmeasured DescriptorMismatch</td>
+  </tr>
+  <tr>
+    <td class="ic">consensus</td>
+    <td class="ic">known-flags Authority BadExit Exit Fast Guard HSDir MiddleOnly NoEdConsensus Running Stable StaleDesc Sybil V2Dir Valid ReachableIPv6 NoIPv6Consensus FallbackDir Unmeasured DescriptorMismatch</td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="flagthresholds">
+<h3><a href="#flagthresholds" class="anchor">Flag Thresholds</a></h3>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="640">
+  </colgroup>
+  <tr>
+    <td>moria1</td>
+    <td>flag-thresholds stable-uptime=1389539 stable-mtbf=28070380 fast-speed=1048000 guard-wfu=0.98 guard-tk=691200 guard-bw-inc-exits=27000000 guard-bw-exc-exits=26000000 hsdir-wfu=0.98 hsdir-tk=852917 enough-mtbf=1 ignoring-advertised-bws=1</td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>flag-thresholds stable-uptime=1150103 stable-mtbf=4965038 fast-speed=102000 guard-wfu=0.98 guard-tk=691200 guard-bw-inc-exits=33000000 guard-bw-exc-exits=29000000 enough-mtbf=1 ignoring-advertised-bws=1</td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td>flag-thresholds stable-uptime=860237 stable-mtbf=3857435 fast-speed=102000 guard-wfu=0.98 guard-tk=691200 guard-bw-inc-exits=10000000 guard-bw-exc-exits=10000000 enough-mtbf=1 ignoring-advertised-bws=0</td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>flag-thresholds stable-uptime=1088805 stable-mtbf=5259728 fast-speed=102000 guard-wfu=0.98 guard-tk=691200 guard-bw-inc-exits=35000000 guard-bw-exc-exits=29000000 enough-mtbf=1 ignoring-advertised-bws=1</td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td>flag-thresholds stable-uptime=1064603 stable-mtbf=1108770 fast-speed=102000 guard-wfu=0.98 guard-tk=691200 guard-bw-inc-exits=10000000 guard-bw-exc-exits=10000000 enough-mtbf=1 ignoring-advertised-bws=0</td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>flag-thresholds stable-uptime=1064757 stable-mtbf=3784470 fast-speed=102000 guard-wfu=0.98 guard-tk=691200 guard-bw-inc-exits=37000000 guard-bw-exc-exits=28000000 enough-mtbf=1 ignoring-advertised-bws=1</td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td>flag-thresholds stable-uptime=1100589 stable-mtbf=5572994 fast-speed=102000 guard-wfu=0.98 guard-tk=691200 guard-bw-inc-exits=29000000 guard-bw-exc-exits=26000000 enough-mtbf=1 ignoring-advertised-bws=1</td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>flag-thresholds stable-uptime=1015680 stable-mtbf=5216781 fast-speed=102000 guard-wfu=0.98 guard-tk=691200 guard-bw-inc-exits=26000000 guard-bw-exc-exits=24000000 enough-mtbf=1 ignoring-advertised-bws=1</td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td>flag-thresholds stable-uptime=1067502 stable-mtbf=4819110 fast-speed=102000 guard-wfu=0.98 guard-tk=691200 guard-bw-inc-exits=10000000 guard-bw-exc-exits=10000000 enough-mtbf=1 ignoring-advertised-bws=0</td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="numberofrelays">
+<h3><a href="#numberofrelays" class="anchor">Number of relays voted about</a></h3>
+<p>
+  You can also view <a href="graphs.html">historical voting graphs</a>.
+</p>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="320">
+    <col width="320">
+  </colgroup>
+  <tr>
+    <td>moria1</td>
+    <td>9774 total</td>
+    <td>8635 Running</td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>9922 total</td>
+    <td>9334 Running</td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td>11434 total</td>
+    <td>10382 Running</td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>9906 total</td>
+    <td>9489 Running</td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td>9972 total</td>
+    <td>9483 Running</td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>9902 total</td>
+    <td>9486 Running</td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td>9910 total</td>
+    <td>9543 Running</td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>9907 total</td>
+    <td>9247 Running</td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td>9917 total</td>
+    <td>9482 Running</td>
+  </tr>
+  <tr>
+    <td class="ic">consensus</td>
+    <td/>
+    <td class="ic">9497 Running</td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="ipv6stats">
+<h3><a href="#ipv6stats" class="anchor">IPv6 Statistics</a></h3>
+<br>
+Percentages are of total number of relays in the vote or cosensus, and then percentage of bandwidth weight.
+<br>
+When a DirAuth reports 0 relays with an IPv6 ORPort, the DirAuth itself lacks IPv6. When the second percentage (bw weight) is missing, the DirAuth does not have a bwauth.
+<br>
+<table id="ipv6stats-tbl" border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="168">
+    <col width="136">
+    <col width="168">
+    <col width="168">
+  </colgroup>
+  <tr>
+    <th>DirAuth</th>    <th>IPv6 ORPort</th>    <th>Partial Reachability Support</th>    <th>Full Reachability Support</th>  </tr>
+  <tr>
+    <td>moria1</td>
+    <td>      4569 <span>(46.75%, 52.08%)</span>    </td>
+    <td>      9768 <span>(99.94%, 100.0%)</span>    </td>
+    <td>      9768 <span>(99.94%, 100.0%)</span>    </td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>      4452 <span>(44.87%, 56.1%)</span>    </td>
+    <td>      9922 <span>(100.0%, 100.0%)</span>    </td>
+    <td>      9922 <span>(100.0%, 100.0%)</span>    </td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td>      4614 <span>(40.35%)</span>    </td>
+    <td>      11434 <span>(100.0%)</span>    </td>
+    <td>      11434 <span>(100.0%)</span>    </td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>      4601 <span>(46.45%, 59.86%)</span>    </td>
+    <td>      9906 <span>(100.0%, 100.0%)</span>    </td>
+    <td>      9906 <span>(100.0%, 100.0%)</span>    </td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td>      4593 <span>(46.06%)</span>    </td>
+    <td>      9972 <span>(100.0%)</span>    </td>
+    <td>      9972 <span>(100.0%)</span>    </td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>      4591 <span>(46.36%, 61.47%)</span>    </td>
+    <td>      9902 <span>(100.0%, 100.0%)</span>    </td>
+    <td>      9902 <span>(100.0%, 100.0%)</span>    </td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td>      0 <span>(0.0%)</span>    </td>
+    <td>      9910 <span>(100.0%)</span>    </td>
+    <td>      9910 <span>(100.0%)</span>    </td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>      4595 <span>(46.38%, 55.81%)</span>    </td>
+    <td>      9907 <span>(100.0%, 100.0%)</span>    </td>
+    <td>      9907 <span>(100.0%, 100.0%)</span>    </td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td>      4587 <span>(46.25%)</span>    </td>
+    <td>      9917 <span>(100.0%)</span>    </td>
+    <td>      9917 <span>(100.0%)</span>    </td>
+  </tr>
+  <tr>
+    <td>consensus</td>
+    <td class="ic">      4588 <span>(48.31%, 60.0%)</span>    </td>
+    <td class="ic">      9497 <span>(100.0%, 100.0%)</span>    </td>
+    <td class="ic">      9497 <span>(100.0%, 100.0%)</span>    </td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="consensusmethods">
+<h3><a href="#consensusmethods" class="anchor">Consensus methods</a></h3>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="640">
+  </colgroup>
+  <tr>
+    <td>moria1</td>
+    <td>consensus-methods 32 33 34 35</td>
+  </tr>
+  <tr>
+    <td class="oiv">tor26</td>
+    <td class="oiv">consensus-methods 28 29 30 31 32 33</td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td>consensus-methods 32 33 34 35</td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>consensus-methods 32 33 34 35</td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td>consensus-methods 32 33 34 35</td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>consensus-methods 32 33 34 35</td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td>consensus-methods 32 33 34 35</td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>consensus-methods 32 33 34 35</td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td>consensus-methods 32 33 34 35</td>
+  </tr>
+  <tr>
+    <td class="ic">consensus</td>
+    <td class="ic">consensus-method 35    </td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="recommendedversions">
+<h3><a href="#recommendedversions" class="anchor">Recommended versions</a></h3>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="640">
+  </colgroup>
+  <tr>
+    <td>moria1</td>
+    <td>client-versions 0.4.8.19, 0.4.8.20, 0.4.8.21, 0.4.8.22, 0.4.9.4-rc, 0.4.9.5</td>
+  </tr>
+  <tr>
+    <td>moria1</td>
+    <td>server-versions 0.4.8.21, 0.4.8.22, 0.4.9.4-rc, 0.4.9.5</td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>client-versions 0.4.8.19, 0.4.8.20, 0.4.8.21, 0.4.8.22, 0.4.9.4-rc, 0.4.9.5</td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>server-versions 0.4.8.21, 0.4.8.22, 0.4.9.4-rc, 0.4.9.5</td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>client-versions 0.4.8.19, 0.4.8.20, 0.4.8.21, 0.4.8.22, 0.4.9.4-rc, 0.4.9.5</td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>server-versions 0.4.8.21, 0.4.8.22, 0.4.9.4-rc, 0.4.9.5</td>
+  </tr>
+  <tr>
+    <td class="ic">consensus</td>
+    <td class="ic">client-versions 0.4.8.19, 0.4.8.20, 0.4.8.21, 0.4.8.22, 0.4.9.4-rc, 0.4.9.5</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="ic">server-versions 0.4.8.21, 0.4.8.22, 0.4.9.4-rc, 0.4.9.5</td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="consensusparams">
+<h3><a href="#consensusparams" class="anchor">Consensus parameters</a></h3>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="640">
+  </colgroup>
+  <tr>
+    <td>moria1</td>
+    <td>params AuthDirMaxServersPerAddr=8 CircuitPriorityHalflifeMsec=30000 DoSCircuitCreationBurst=60 DoSCircuitCreationEnabled=1 DoSCircuitCreationMinConnections=2 DoSCircuitCreationRate=2 DoSConnectionEnabled=1 DoSConnectionMaxConcurrentCount=50 DoSRefuseSingleHopClientRendezvous=1 ExtendByEd25519ID=1 KISTSchedRunInterval=3 NumNTorsPerTAP=100 UseOptimisticData=1 bwauthpid=1 bwscanner_cc=1 cbttestfreq=10 cc_alg=2 cc_cwnd_full_gap=4 cc_cwnd_full_minpct=25 cc_cwnd_inc=1 cc_cwnd_inc_rate=31 cc_cwnd_min=124 cc_sscap_exit=600 cc_sscap_onion=475 cc_sscap_sbws=600 cc_vegas_alpha_exit=186 cc_vegas_alpha_sbws=186 cc_vegas_beta_onion=372 cc_vegas_beta_sbws=248 cc_vegas_delta_exit=310 cc_vegas_delta_onion=434 cc_vegas_delta_sbws=310 cc_vegas_gamma_onion=248 cc_vegas_gamma_sbws=186 cfx_low_exit_threshold=5000 circ_max_cell_queue_size=1250 circ_max_cell_queue_size_out=1000 dos_num_circ_max_outq=5 guard-n-primary-dir-guards-to-use=2 guard-n-primary-guards-to-use=2 hs_service_max_rdv_failures=1 hsdir_spread_store=4 overload_onionskin_ntor_period_secs=10800 overload_onionskin_ntor_scale_percent=500 sendme_accept_min_version=1</td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>params AuthDirMaxServersPerAddr=8 CircuitPriorityHalflifeMsec=30000 DoSCircuitCreationBurst=60 DoSCircuitCreationEnabled=1 DoSCircuitCreationMinConnections=2 DoSCircuitCreationRate=2 DoSConnectionEnabled=1 DoSConnectionMaxConcurrentCount=50 DoSRefuseSingleHopClientRendezvous=1 ExtendByEd25519ID=1 KISTSchedRunInterval=3 NumNTorsPerTAP=100 UseOptimisticData=1 bwauthpid=1 bwscanner_cc=1 cbttestfreq=10 cc_alg=2 cc_cwnd_full_gap=4 cc_cwnd_full_minpct=25 cc_cwnd_inc=1 cc_cwnd_inc_rate=31 cc_cwnd_min=124 cc_sscap_exit=600 cc_sscap_onion=475 cc_sscap_sbws=600 cc_vegas_alpha_exit=186 cc_vegas_alpha_sbws=186 cc_vegas_beta_onion=372 cc_vegas_beta_sbws=248 cc_vegas_delta_exit=310 cc_vegas_delta_onion=434 cc_vegas_delta_sbws=310 cc_vegas_gamma_onion=248 cc_vegas_gamma_sbws=186 cfx_low_exit_threshold=5000 circ_max_cell_queue_size=1250 circ_max_cell_queue_size_out=1000 dos_num_circ_max_outq=5 guard-n-primary-dir-guards-to-use=2 guard-n-primary-guards-to-use=2 hs_service_max_rdv_failures=1 hsdir_spread_store=4 overload_onionskin_ntor_period_secs=10800 overload_onionskin_ntor_scale_percent=500 sendme_accept_min_version=1</td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td>params AuthDirMaxServersPerAddr=8 CircuitPriorityHalflifeMsec=30000 DoSCircuitCreationBurst=60 DoSCircuitCreationEnabled=1 DoSCircuitCreationMinConnections=2 DoSCircuitCreationRate=2 DoSConnectionEnabled=1 DoSConnectionMaxConcurrentCount=50 DoSRefuseSingleHopClientRendezvous=1 ExtendByEd25519ID=1 KISTSchedRunInterval=3 NumNTorsPerTAP=100 UseOptimisticData=1 bwauthpid=1 bwscanner_cc=1 cbttestfreq=10 cc_alg=2 cc_cwnd_full_gap=4 cc_cwnd_full_minpct=25 cc_cwnd_inc=1 cc_cwnd_inc_rate=31 cc_cwnd_min=124 cc_sscap_exit=600 cc_sscap_onion=475 cc_sscap_sbws=600 cc_vegas_alpha_exit=186 cc_vegas_alpha_sbws=186 cc_vegas_beta_onion=372 cc_vegas_beta_sbws=248 cc_vegas_delta_exit=310 cc_vegas_delta_onion=434 cc_vegas_delta_sbws=310 cc_vegas_gamma_onion=248 cc_vegas_gamma_sbws=186 cfx_low_exit_threshold=5000 circ_max_cell_queue_size=1250 circ_max_cell_queue_size_out=1000 dos_num_circ_max_outq=5 guard-n-primary-dir-guards-to-use=2 guard-n-primary-guards-to-use=2 hs_service_max_rdv_failures=1 hsdir_spread_store=4 overload_onionskin_ntor_period_secs=10800 overload_onionskin_ntor_scale_percent=500 sendme_accept_min_version=1</td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>params AuthDirMaxServersPerAddr=8 CircuitPriorityHalflifeMsec=30000 DoSCircuitCreationBurst=60 DoSCircuitCreationEnabled=1 DoSCircuitCreationMinConnections=2 DoSCircuitCreationRate=2 DoSConnectionEnabled=1 DoSConnectionMaxConcurrentCount=50 DoSRefuseSingleHopClientRendezvous=1 ExtendByEd25519ID=1 KISTSchedRunInterval=3 NumNTorsPerTAP=100 UseOptimisticData=1 bwauthpid=1 bwscanner_cc=1 cbttestfreq=10 cc_alg=2 cc_cwnd_full_gap=4 cc_cwnd_full_minpct=25 cc_cwnd_inc=1 cc_cwnd_inc_rate=31 cc_cwnd_min=124 cc_sscap_exit=600 cc_sscap_onion=475 cc_sscap_sbws=600 cc_vegas_alpha_exit=186 cc_vegas_alpha_sbws=186 cc_vegas_beta_onion=372 cc_vegas_beta_sbws=248 cc_vegas_delta_exit=310 cc_vegas_delta_onion=434 cc_vegas_delta_sbws=310 cc_vegas_gamma_onion=248 cc_vegas_gamma_sbws=186 cfx_low_exit_threshold=5000 circ_max_cell_queue_size=1250 circ_max_cell_queue_size_out=1000 dos_num_circ_max_outq=5 guard-n-primary-dir-guards-to-use=2 guard-n-primary-guards-to-use=2 hs_service_max_rdv_failures=1 hsdir_spread_store=4 overload_onionskin_ntor_period_secs=10800 overload_onionskin_ntor_scale_percent=500 sendme_accept_min_version=1</td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td>params AuthDirMaxServersPerAddr=8 CircuitPriorityHalflifeMsec=30000 DoSCircuitCreationBurst=60 DoSCircuitCreationEnabled=1 DoSCircuitCreationMinConnections=2 DoSCircuitCreationRate=2 DoSConnectionEnabled=1 DoSConnectionMaxConcurrentCount=50 DoSRefuseSingleHopClientRendezvous=1 ExtendByEd25519ID=1 KISTSchedRunInterval=3 NumNTorsPerTAP=100 UseOptimisticData=1 bwauthpid=1 bwscanner_cc=1 cbttestfreq=10 cc_alg=2 cc_cwnd_full_gap=4 cc_cwnd_full_minpct=25 cc_cwnd_inc=1 cc_cwnd_inc_rate=31 cc_cwnd_min=124 cc_sscap_exit=600 cc_sscap_onion=475 cc_sscap_sbws=600 cc_vegas_alpha_exit=186 cc_vegas_alpha_sbws=186 cc_vegas_beta_onion=372 cc_vegas_beta_sbws=248 cc_vegas_delta_exit=310 cc_vegas_delta_onion=434 cc_vegas_delta_sbws=310 cc_vegas_gamma_onion=248 cc_vegas_gamma_sbws=186 cfx_low_exit_threshold=5000 circ_max_cell_queue_size=1250 circ_max_cell_queue_size_out=1000 dos_num_circ_max_outq=5 guard-n-primary-dir-guards-to-use=2 guard-n-primary-guards-to-use=2 hs_service_max_rdv_failures=1 hsdir_spread_store=4 overload_onionskin_ntor_period_secs=10800 overload_onionskin_ntor_scale_percent=500 sendme_accept_min_version=1</td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>params AuthDirMaxServersPerAddr=8 CircuitPriorityHalflifeMsec=30000 DoSCircuitCreationBurst=60 DoSCircuitCreationEnabled=1 DoSCircuitCreationMinConnections=2 DoSCircuitCreationRate=2 DoSConnectionEnabled=1 DoSConnectionMaxConcurrentCount=50 DoSRefuseSingleHopClientRendezvous=1 ExtendByEd25519ID=1 KISTSchedRunInterval=3 NumNTorsPerTAP=100 UseOptimisticData=1 bwauthpid=1 bwscanner_cc=1 cbttestfreq=10 cc_alg=2 cc_cwnd_full_gap=4 cc_cwnd_full_minpct=25 cc_cwnd_inc=1 cc_cwnd_inc_rate=31 cc_cwnd_min=124 cc_sscap_exit=600 cc_sscap_onion=475 cc_sscap_sbws=600 cc_vegas_alpha_exit=186 cc_vegas_alpha_sbws=186 cc_vegas_beta_onion=372 cc_vegas_beta_sbws=248 cc_vegas_delta_exit=310 cc_vegas_delta_onion=434 cc_vegas_delta_sbws=310 cc_vegas_gamma_onion=248 cc_vegas_gamma_sbws=186 cfx_low_exit_threshold=5000 circ_max_cell_queue_size=1250 circ_max_cell_queue_size_out=1000 dos_num_circ_max_outq=5 guard-n-primary-dir-guards-to-use=2 guard-n-primary-guards-to-use=2 hs_service_max_rdv_failures=1 hsdir_spread_store=4 overload_onionskin_ntor_period_secs=10800 overload_onionskin_ntor_scale_percent=500 sendme_accept_min_version=1</td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td>params AuthDirMaxServersPerAddr=8 CircuitPriorityHalflifeMsec=30000 DoSCircuitCreationBurst=60 DoSCircuitCreationEnabled=1 DoSCircuitCreationMinConnections=2 DoSCircuitCreationRate=2 DoSConnectionEnabled=1 DoSConnectionMaxConcurrentCount=50 DoSRefuseSingleHopClientRendezvous=1 ExtendByEd25519ID=1 KISTSchedRunInterval=3 NumNTorsPerTAP=100 UseOptimisticData=1 bwauthpid=1 bwscanner_cc=1 cbttestfreq=10 cc_alg=2 cc_cwnd_full_gap=4 cc_cwnd_full_minpct=25 cc_cwnd_inc=1 cc_cwnd_inc_rate=31 cc_cwnd_min=124 cc_sscap_exit=600 cc_sscap_onion=475 cc_sscap_sbws=600 cc_vegas_alpha_exit=186 cc_vegas_alpha_sbws=186 cc_vegas_beta_onion=372 cc_vegas_beta_sbws=248 cc_vegas_delta_exit=310 cc_vegas_delta_onion=434 cc_vegas_delta_sbws=310 cc_vegas_gamma_onion=248 cc_vegas_gamma_sbws=186 cfx_low_exit_threshold=5000 circ_max_cell_queue_size=1250 circ_max_cell_queue_size_out=1000 dos_num_circ_max_outq=5 guard-n-primary-dir-guards-to-use=2 guard-n-primary-guards-to-use=2 hs_service_max_rdv_failures=1 hsdir_spread_store=4 overload_onionskin_ntor_period_secs=10800 overload_onionskin_ntor_scale_percent=500 sendme_accept_min_version=1</td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>params AuthDirMaxServersPerAddr=8 CircuitPriorityHalflifeMsec=30000 DoSCircuitCreationBurst=60 DoSCircuitCreationEnabled=1 DoSCircuitCreationMinConnections=2 DoSCircuitCreationRate=2 DoSConnectionEnabled=1 DoSConnectionMaxConcurrentCount=50 DoSRefuseSingleHopClientRendezvous=1 ExtendByEd25519ID=1 KISTSchedRunInterval=3 NumNTorsPerTAP=100 UseOptimisticData=1 bwauthpid=1 bwscanner_cc=1 cbttestfreq=10 cc_alg=2 cc_cwnd_full_gap=4 cc_cwnd_full_minpct=25 cc_cwnd_inc=1 cc_cwnd_inc_rate=31 cc_cwnd_min=124 cc_sscap_exit=600 cc_sscap_onion=475 cc_sscap_sbws=600 cc_vegas_alpha_exit=186 cc_vegas_alpha_sbws=186 cc_vegas_beta_onion=372 cc_vegas_beta_sbws=248 cc_vegas_delta_exit=310 cc_vegas_delta_onion=434 cc_vegas_delta_sbws=310 cc_vegas_gamma_onion=248 cc_vegas_gamma_sbws=186 cfx_low_exit_threshold=5000 circ_max_cell_queue_size=1250 circ_max_cell_queue_size_out=1000 dos_num_circ_max_outq=5 guard-n-primary-dir-guards-to-use=2 guard-n-primary-guards-to-use=2 hs_service_max_rdv_failures=1 hsdir_spread_store=4 overload_onionskin_ntor_period_secs=10800 overload_onionskin_ntor_scale_percent=500 sendme_accept_min_version=1</td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td>params AuthDirMaxServersPerAddr=8 CircuitPriorityHalflifeMsec=30000 DoSCircuitCreationBurst=60 DoSCircuitCreationEnabled=1 DoSCircuitCreationMinConnections=2 DoSCircuitCreationRate=2 DoSConnectionEnabled=1 DoSConnectionMaxConcurrentCount=50 DoSRefuseSingleHopClientRendezvous=1 ExtendByEd25519ID=1 KISTSchedRunInterval=3 NumNTorsPerTAP=100 UseOptimisticData=1 bwauthpid=1 bwscanner_cc=1 cbttestfreq=10 cc_alg=2 cc_cwnd_full_gap=4 cc_cwnd_full_minpct=25 cc_cwnd_inc=1 cc_cwnd_inc_rate=31 cc_cwnd_min=124 cc_sscap_exit=600 cc_sscap_onion=475 cc_sscap_sbws=600 cc_vegas_alpha_exit=186 cc_vegas_alpha_sbws=186 cc_vegas_beta_onion=372 cc_vegas_beta_sbws=248 cc_vegas_delta_exit=310 cc_vegas_delta_onion=434 cc_vegas_delta_sbws=310 cc_vegas_gamma_onion=248 cc_vegas_gamma_sbws=186 cfx_low_exit_threshold=5000 circ_max_cell_queue_size=1250 circ_max_cell_queue_size_out=1000 dos_num_circ_max_outq=5 guard-n-primary-dir-guards-to-use=2 guard-n-primary-guards-to-use=2 hs_service_max_rdv_failures=1 hsdir_spread_store=4 overload_onionskin_ntor_period_secs=10800 overload_onionskin_ntor_scale_percent=500 sendme_accept_min_version=1</td>
+  </tr>
+  <tr>
+    <td class="ic">consensus</td>
+    <td class="ic">params AuthDirMaxServersPerAddr=8 CircuitPriorityHalflifeMsec=30000 DoSCircuitCreationBurst=60 DoSCircuitCreationEnabled=1 DoSCircuitCreationMinConnections=2 DoSCircuitCreationRate=2 DoSConnectionEnabled=1 DoSConnectionMaxConcurrentCount=50 DoSRefuseSingleHopClientRendezvous=1 ExtendByEd25519ID=1 KISTSchedRunInterval=3 NumNTorsPerTAP=100 UseOptimisticData=1 bwauthpid=1 bwscanner_cc=1 cbttestfreq=10 cc_alg=2 cc_cwnd_full_gap=4 cc_cwnd_full_minpct=25 cc_cwnd_inc=1 cc_cwnd_inc_rate=31 cc_cwnd_min=124 cc_sscap_exit=600 cc_sscap_onion=475 cc_sscap_sbws=600 cc_vegas_alpha_exit=186 cc_vegas_alpha_sbws=186 cc_vegas_beta_onion=372 cc_vegas_beta_sbws=248 cc_vegas_delta_exit=310 cc_vegas_delta_onion=434 cc_vegas_delta_sbws=310 cc_vegas_gamma_onion=248 cc_vegas_gamma_sbws=186 cfx_low_exit_threshold=5000 circ_max_cell_queue_size=1250 circ_max_cell_queue_size_out=1000 dos_num_circ_max_outq=5 guard-n-primary-dir-guards-to-use=2 guard-n-primary-guards-to-use=2 hs_service_max_rdv_failures=1 hsdir_spread_store=4 overload_onionskin_ntor_period_secs=10800 overload_onionskin_ntor_scale_percent=500 sendme_accept_min_version=1    </td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="authoritykeys">
+<h3><a href="#authoritykeys" class="anchor">Authority keys</a></h3>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="300">
+    <col width="170">
+    <col width="170">
+  </colgroup>
+  <tr>
+    <th>Name</th>
+    <th>Expiry</th>
+    <th>Identity Key Len.</th>
+    <th>Signing Key Len.</th>
+  </tr>
+  <tr>
+    <td>moria1</td>
+    <td>2026-04-18 06:10:57</td>
+    <td>3072</td>
+    <td>2048</td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>2026-07-01 00:00:00</td>
+    <td>3072</td>
+    <td>3072</td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td>2026-04-07 13:52:45</td>
+    <td>3072</td>
+    <td>2048</td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>2027-01-09 23:22:35</td>
+    <td>3072</td>
+    <td>2048</td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td>2027-02-15 22:39:01</td>
+    <td>3072</td>
+    <td>2048</td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>2026-05-15 08:52:39</td>
+    <td>3072</td>
+    <td>2048</td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td>2026-08-17 20:34:03</td>
+    <td>3072</td>
+    <td>2048</td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>2027-01-26 17:41:30</td>
+    <td>3072</td>
+    <td>2048</td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td>2026-05-30 07:56:58</td>
+    <td>3072</td>
+    <td>2048</td>
+  </tr>
+</table>
+<br>
+<p><i>All times UTC. Note that expiration dates of any legacy keys are not included in votes and therefore not listed here!</i></p>
+<br>
+
+
+ <!-- ================================================================= --><a name="authorityclocks">
+<h3><a href="#authorityclocks" class="anchor">Authority Clock Skew</a></h3>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="640">
+  </colgroup>
+  <tr>
+    <th>Name</th>
+    <th>Approximate Clock Skew</th>
+  </tr>
+  <tr>
+    <td>moria1</td>
+    <td>-0.78 seconds</td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>-0.01 seconds</td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td>-0.03 seconds</td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>-0.06 seconds</td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td>-0.08 seconds</td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>-0.11 seconds</td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td>-0.17 seconds</td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>-0.41 seconds</td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td>-0.73 seconds</td>
+  </tr>
+</table>
+<br>
+<p><i>Times are roughly accurate, anything below a couple seconds should be fine. Please use this table as a guide rather than an authoritative source.</i></p>
+<br>
+
+
+ <!-- ================================================================= --><a name="sharedrandom">
+<h3><a href="#sharedrandom" class="anchor">Shared Random</a></h3>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="140">
+    <col width="180">
+    <col width="480">
+  </colgroup>
+  <tr>
+    <td>moria1</td>
+    <td>Previous</td>
+    <td>9 uRjcmObN1XK/JENWLc6N/0LCAGHqSM9zAdOsARKg/eY=</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Current</td>
+    <td>9 QfHCgXp/aT+0RTqfHIMx/4EzDdFGBsg/UjL8Y4Ln194=</td>
+</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Commitments</td>
+    <td style="font-size:x-small">[V:1 A:sha3-256 C:AAAAAGm7PIB7/E38ftlK4x9u7wXltYzy1GjPcCdZM5lbdE7sfYHzEw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB4I3KCuBJZaiRTVlISGVYQuYex5KVliiAaCtUyOi3Yxw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAgCSnMi/fzG9VMZBhqEDLyW6jxNDP05zf9V8gCQUuLiA==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAInjPzmFE/ELudwrdbFHqQsOMdDeuQpwLYB1u+eIRuPQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBl7ih7MwdvfTRtEORhabw4CGyfzZPsJbIHqe4TsTnr6w==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB0dYV+ICfByFRmwC1Ox0PcrF9spwsJ8RcLWib0NtP+ow==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBzTGR4Ty1T9KjYnlqm5f/7LEMsgxbV1aBlGPCLi8ZPcQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PID6akL02IkIVUpIHAiH3RTd208aPlA4Alz47IXiLHc6Lg==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAj5CxE2M8gZrNSgbOkrjzflHlh1qPyeh48FHoqsui4nw==R:(Empty)]</td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>Previous</td>
+    <td>9 uRjcmObN1XK/JENWLc6N/0LCAGHqSM9zAdOsARKg/eY=</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Current</td>
+    <td>9 QfHCgXp/aT+0RTqfHIMx/4EzDdFGBsg/UjL8Y4Ln194=</td>
+</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Commitments</td>
+    <td style="font-size:x-small">[V:1 A:sha3-256 C:AAAAAGm7PIB7/E38ftlK4x9u7wXltYzy1GjPcCdZM5lbdE7sfYHzEw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB4I3KCuBJZaiRTVlISGVYQuYex5KVliiAaCtUyOi3Yxw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAgCSnMi/fzG9VMZBhqEDLyW6jxNDP05zf9V8gCQUuLiA==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAInjPzmFE/ELudwrdbFHqQsOMdDeuQpwLYB1u+eIRuPQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBl7ih7MwdvfTRtEORhabw4CGyfzZPsJbIHqe4TsTnr6w==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB0dYV+ICfByFRmwC1Ox0PcrF9spwsJ8RcLWib0NtP+ow==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBzTGR4Ty1T9KjYnlqm5f/7LEMsgxbV1aBlGPCLi8ZPcQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PID6akL02IkIVUpIHAiH3RTd208aPlA4Alz47IXiLHc6Lg==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAj5CxE2M8gZrNSgbOkrjzflHlh1qPyeh48FHoqsui4nw==R:(Empty)]</td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td>Previous</td>
+    <td>9 uRjcmObN1XK/JENWLc6N/0LCAGHqSM9zAdOsARKg/eY=</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Current</td>
+    <td>9 QfHCgXp/aT+0RTqfHIMx/4EzDdFGBsg/UjL8Y4Ln194=</td>
+</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Commitments</td>
+    <td style="font-size:x-small">[V:1 A:sha3-256 C:AAAAAGm7PIB7/E38ftlK4x9u7wXltYzy1GjPcCdZM5lbdE7sfYHzEw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB4I3KCuBJZaiRTVlISGVYQuYex5KVliiAaCtUyOi3Yxw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAgCSnMi/fzG9VMZBhqEDLyW6jxNDP05zf9V8gCQUuLiA==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAInjPzmFE/ELudwrdbFHqQsOMdDeuQpwLYB1u+eIRuPQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBl7ih7MwdvfTRtEORhabw4CGyfzZPsJbIHqe4TsTnr6w==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB0dYV+ICfByFRmwC1Ox0PcrF9spwsJ8RcLWib0NtP+ow==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBzTGR4Ty1T9KjYnlqm5f/7LEMsgxbV1aBlGPCLi8ZPcQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PID6akL02IkIVUpIHAiH3RTd208aPlA4Alz47IXiLHc6Lg==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAj5CxE2M8gZrNSgbOkrjzflHlh1qPyeh48FHoqsui4nw==R:(Empty)]</td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>Previous</td>
+    <td>9 uRjcmObN1XK/JENWLc6N/0LCAGHqSM9zAdOsARKg/eY=</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Current</td>
+    <td>9 QfHCgXp/aT+0RTqfHIMx/4EzDdFGBsg/UjL8Y4Ln194=</td>
+</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Commitments</td>
+    <td style="font-size:x-small">[V:1 A:sha3-256 C:AAAAAGm7PIB7/E38ftlK4x9u7wXltYzy1GjPcCdZM5lbdE7sfYHzEw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB4I3KCuBJZaiRTVlISGVYQuYex5KVliiAaCtUyOi3Yxw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAgCSnMi/fzG9VMZBhqEDLyW6jxNDP05zf9V8gCQUuLiA==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAInjPzmFE/ELudwrdbFHqQsOMdDeuQpwLYB1u+eIRuPQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBl7ih7MwdvfTRtEORhabw4CGyfzZPsJbIHqe4TsTnr6w==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB0dYV+ICfByFRmwC1Ox0PcrF9spwsJ8RcLWib0NtP+ow==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBzTGR4Ty1T9KjYnlqm5f/7LEMsgxbV1aBlGPCLi8ZPcQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PID6akL02IkIVUpIHAiH3RTd208aPlA4Alz47IXiLHc6Lg==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAj5CxE2M8gZrNSgbOkrjzflHlh1qPyeh48FHoqsui4nw==R:(Empty)]</td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td>Previous</td>
+    <td>9 uRjcmObN1XK/JENWLc6N/0LCAGHqSM9zAdOsARKg/eY=</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Current</td>
+    <td>9 QfHCgXp/aT+0RTqfHIMx/4EzDdFGBsg/UjL8Y4Ln194=</td>
+</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Commitments</td>
+    <td style="font-size:x-small">[V:1 A:sha3-256 C:AAAAAGm7PIB7/E38ftlK4x9u7wXltYzy1GjPcCdZM5lbdE7sfYHzEw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB4I3KCuBJZaiRTVlISGVYQuYex5KVliiAaCtUyOi3Yxw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAgCSnMi/fzG9VMZBhqEDLyW6jxNDP05zf9V8gCQUuLiA==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAInjPzmFE/ELudwrdbFHqQsOMdDeuQpwLYB1u+eIRuPQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBl7ih7MwdvfTRtEORhabw4CGyfzZPsJbIHqe4TsTnr6w==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB0dYV+ICfByFRmwC1Ox0PcrF9spwsJ8RcLWib0NtP+ow==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBzTGR4Ty1T9KjYnlqm5f/7LEMsgxbV1aBlGPCLi8ZPcQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PID6akL02IkIVUpIHAiH3RTd208aPlA4Alz47IXiLHc6Lg==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAj5CxE2M8gZrNSgbOkrjzflHlh1qPyeh48FHoqsui4nw==R:(Empty)]</td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>Previous</td>
+    <td>9 uRjcmObN1XK/JENWLc6N/0LCAGHqSM9zAdOsARKg/eY=</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Current</td>
+    <td>9 QfHCgXp/aT+0RTqfHIMx/4EzDdFGBsg/UjL8Y4Ln194=</td>
+</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Commitments</td>
+    <td style="font-size:x-small">[V:1 A:sha3-256 C:AAAAAGm7PIB7/E38ftlK4x9u7wXltYzy1GjPcCdZM5lbdE7sfYHzEw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB4I3KCuBJZaiRTVlISGVYQuYex5KVliiAaCtUyOi3Yxw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAgCSnMi/fzG9VMZBhqEDLyW6jxNDP05zf9V8gCQUuLiA==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAInjPzmFE/ELudwrdbFHqQsOMdDeuQpwLYB1u+eIRuPQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBl7ih7MwdvfTRtEORhabw4CGyfzZPsJbIHqe4TsTnr6w==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB0dYV+ICfByFRmwC1Ox0PcrF9spwsJ8RcLWib0NtP+ow==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBzTGR4Ty1T9KjYnlqm5f/7LEMsgxbV1aBlGPCLi8ZPcQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PID6akL02IkIVUpIHAiH3RTd208aPlA4Alz47IXiLHc6Lg==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAj5CxE2M8gZrNSgbOkrjzflHlh1qPyeh48FHoqsui4nw==R:(Empty)]</td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td>Previous</td>
+    <td>9 uRjcmObN1XK/JENWLc6N/0LCAGHqSM9zAdOsARKg/eY=</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Current</td>
+    <td>9 QfHCgXp/aT+0RTqfHIMx/4EzDdFGBsg/UjL8Y4Ln194=</td>
+</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Commitments</td>
+    <td style="font-size:x-small">[V:1 A:sha3-256 C:AAAAAGm7PIB7/E38ftlK4x9u7wXltYzy1GjPcCdZM5lbdE7sfYHzEw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB4I3KCuBJZaiRTVlISGVYQuYex5KVliiAaCtUyOi3Yxw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAgCSnMi/fzG9VMZBhqEDLyW6jxNDP05zf9V8gCQUuLiA==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAInjPzmFE/ELudwrdbFHqQsOMdDeuQpwLYB1u+eIRuPQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBl7ih7MwdvfTRtEORhabw4CGyfzZPsJbIHqe4TsTnr6w==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB0dYV+ICfByFRmwC1Ox0PcrF9spwsJ8RcLWib0NtP+ow==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBzTGR4Ty1T9KjYnlqm5f/7LEMsgxbV1aBlGPCLi8ZPcQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PID6akL02IkIVUpIHAiH3RTd208aPlA4Alz47IXiLHc6Lg==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAj5CxE2M8gZrNSgbOkrjzflHlh1qPyeh48FHoqsui4nw==R:(Empty)]</td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>Previous</td>
+    <td>9 uRjcmObN1XK/JENWLc6N/0LCAGHqSM9zAdOsARKg/eY=</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Current</td>
+    <td>9 QfHCgXp/aT+0RTqfHIMx/4EzDdFGBsg/UjL8Y4Ln194=</td>
+</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Commitments</td>
+    <td style="font-size:x-small">[V:1 A:sha3-256 C:AAAAAGm7PIB7/E38ftlK4x9u7wXltYzy1GjPcCdZM5lbdE7sfYHzEw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB4I3KCuBJZaiRTVlISGVYQuYex5KVliiAaCtUyOi3Yxw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAgCSnMi/fzG9VMZBhqEDLyW6jxNDP05zf9V8gCQUuLiA==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAInjPzmFE/ELudwrdbFHqQsOMdDeuQpwLYB1u+eIRuPQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBl7ih7MwdvfTRtEORhabw4CGyfzZPsJbIHqe4TsTnr6w==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB0dYV+ICfByFRmwC1Ox0PcrF9spwsJ8RcLWib0NtP+ow==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBzTGR4Ty1T9KjYnlqm5f/7LEMsgxbV1aBlGPCLi8ZPcQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PID6akL02IkIVUpIHAiH3RTd208aPlA4Alz47IXiLHc6Lg==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAj5CxE2M8gZrNSgbOkrjzflHlh1qPyeh48FHoqsui4nw==R:(Empty)]</td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td>Previous</td>
+    <td>9 uRjcmObN1XK/JENWLc6N/0LCAGHqSM9zAdOsARKg/eY=</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Current</td>
+    <td>9 QfHCgXp/aT+0RTqfHIMx/4EzDdFGBsg/UjL8Y4Ln194=</td>
+</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Commitments</td>
+    <td style="font-size:x-small">[V:1 A:sha3-256 C:AAAAAGm7PIB7/E38ftlK4x9u7wXltYzy1GjPcCdZM5lbdE7sfYHzEw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB4I3KCuBJZaiRTVlISGVYQuYex5KVliiAaCtUyOi3Yxw==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAgCSnMi/fzG9VMZBhqEDLyW6jxNDP05zf9V8gCQUuLiA==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAInjPzmFE/ELudwrdbFHqQsOMdDeuQpwLYB1u+eIRuPQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBl7ih7MwdvfTRtEORhabw4CGyfzZPsJbIHqe4TsTnr6w==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIB0dYV+ICfByFRmwC1Ox0PcrF9spwsJ8RcLWib0NtP+ow==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIBzTGR4Ty1T9KjYnlqm5f/7LEMsgxbV1aBlGPCLi8ZPcQ==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PID6akL02IkIVUpIHAiH3RTd208aPlA4Alz47IXiLHc6Lg==R:(Empty)], <br />[V:1 A:sha3-256 C:AAAAAGm7PIAj5CxE2M8gZrNSgbOkrjzflHlh1qPyeh48FHoqsui4nw==R:(Empty)]</td>
+  </tr>
+  <tr>
+    <td class="ic">consensus</td>
+    <td class="ic">Previous</td>
+    <td class="ic">9 uRjcmObN1XK/JENWLc6N/0LCAGHqSM9zAdOsARKg/eY=</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="ic">Current</td>
+    <td class="ic">9 QfHCgXp/aT+0RTqfHIMx/4EzDdFGBsg/UjL8Y4Ln194=</td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="protocols">
+<h3><a href="#protocols" class="anchor">Protocols</a></h3>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="140">
+    <col width="180">
+    <col width="480">
+  </colgroup>
+  <tr>
+    <td>moria1</td>
+    <td>Recommended Client</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4 HSRend=2 Link=4,5 LinkAuth=(none) Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Client</td>
+    <td>Cons=2 Desc=2 DirCache=(none) FlowCtrl=1 HSDir=(none) HSIntro=(none) HSRend=(none) Link=4 LinkAuth=(none) Microdesc=2 Relay=2 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Recommended Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>Recommended Client</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4 HSRend=2 Link=4,5 LinkAuth=(none) Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Client</td>
+    <td>Cons=2 Desc=2 DirCache=(none) FlowCtrl=1 HSDir=(none) HSIntro=(none) HSRend=(none) Link=4 LinkAuth=(none) Microdesc=2 Relay=2 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Recommended Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td>Recommended Client</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4 HSRend=2 Link=4,5 LinkAuth=(none) Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Client</td>
+    <td>Cons=2 Desc=2 DirCache=(none) FlowCtrl=1 HSDir=(none) HSIntro=(none) HSRend=(none) Link=4 LinkAuth=(none) Microdesc=2 Relay=2 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Recommended Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>Recommended Client</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4 HSRend=2 Link=4,5 LinkAuth=(none) Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Client</td>
+    <td>Cons=2 Desc=2 DirCache=(none) FlowCtrl=1 HSDir=(none) HSIntro=(none) HSRend=(none) Link=4 LinkAuth=(none) Microdesc=2 Relay=2 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Recommended Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td>Recommended Client</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4 HSRend=2 Link=4,5 LinkAuth=(none) Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Client</td>
+    <td>Cons=2 Desc=2 DirCache=(none) FlowCtrl=1 HSDir=(none) HSIntro=(none) HSRend=(none) Link=4 LinkAuth=(none) Microdesc=2 Relay=2 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Recommended Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>Recommended Client</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4 HSRend=2 Link=4,5 LinkAuth=(none) Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Client</td>
+    <td>Cons=2 Desc=2 DirCache=(none) FlowCtrl=1 HSDir=(none) HSIntro=(none) HSRend=(none) Link=4 LinkAuth=(none) Microdesc=2 Relay=2 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Recommended Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td>Recommended Client</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4 HSRend=2 Link=4,5 LinkAuth=(none) Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Client</td>
+    <td>Cons=2 Desc=2 DirCache=(none) FlowCtrl=1 HSDir=(none) HSIntro=(none) HSRend=(none) Link=4 LinkAuth=(none) Microdesc=2 Relay=2 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Recommended Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>Recommended Client</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4 HSRend=2 Link=4,5 LinkAuth=(none) Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Client</td>
+    <td>Cons=2 Desc=2 DirCache=(none) FlowCtrl=1 HSDir=(none) HSIntro=(none) HSRend=(none) Link=4 LinkAuth=(none) Microdesc=2 Relay=2 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Recommended Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td>Recommended Client</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4 HSRend=2 Link=4,5 LinkAuth=(none) Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Client</td>
+    <td>Cons=2 Desc=2 DirCache=(none) FlowCtrl=1 HSDir=(none) HSIntro=(none) HSRend=(none) Link=4 LinkAuth=(none) Microdesc=2 Relay=2 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Recommended Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Required Relay</td>
+    <td>Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td class="ic">consensus</td>
+    <td class="ic">Recommended Client</td>
+    <td class="ic">Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4 HSRend=2 Link=4,5 LinkAuth=(none) Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="ic">Required Client</td>
+    <td class="ic">Cons=2 Desc=2 DirCache=(none) FlowCtrl=1 HSDir=(none) HSIntro=(none) HSRend=(none) Link=4 LinkAuth=(none) Microdesc=2 Relay=2 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="ic">Recommended Relay</td>
+    <td class="ic">Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="ic">Required Relay</td>
+    <td class="ic">Cons=2 Desc=2 DirCache=2 FlowCtrl=1,2 HSDir=2 HSIntro=4,5 HSRend=2 Link=4,5 LinkAuth=3 Microdesc=2 Relay=2,3,4 </td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="bwweights">
+<h3><a href="#bwweights" class="anchor">Bandwidth Scanner Weights</a></h3>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="140">
+    <col width="480">
+    <col width="180">
+  </colgroup>
+  <tr>
+    <td class="ic">consensus</td>
+    <td class="ic">Guard-flagged nodes in the guard position</td>
+    <td class="ic">5939</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">non-flagged nodes in the guard Position</td>
+    <td class="ic">5939</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">Guard+Exit-flagged nodes in the guard Position</td>
+    <td class="ic">571</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">Guard-flagged nodes in the middle Position</td>
+    <td class="ic">4061</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">non-flagged nodes in the middle Position</td>
+    <td class="ic">10000</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">Exit-flagged nodes in the middle Position</td>
+    <td class="ic">0</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">Guard+Exit flagged nodes in the middle Position</td>
+    <td class="ic">571</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">Guard flagged nodes in the exit Position</td>
+    <td class="ic">8857</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">non-flagged nodes in the exit Position</td>
+    <td class="ic">10000</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">Exit-flagged nodes in the exit Position</td>
+    <td class="ic">10000</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">Guard+Exit-flagged nodes in the exit Position</td>
+    <td class="ic">8857</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">BEGIN_DIR-supporting Guard-flagged nodes</td>
+    <td class="ic">10000</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">BEGIN_DIR-supporting non-flagged nodes</td>
+    <td class="ic">10000</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">BEGIN_DIR-supporting Exit-flagged nodes</td>
+    <td class="ic">10000</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">BEGIN_DIR-supporting Guard+Exit-flagged nodes</td>
+    <td class="ic">10000</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">Guard flagged nodes for BEGIN_DIR requests</td>
+    <td class="ic">4061</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">non-flagged nodes for BEGIN_DIR requests</td>
+    <td class="ic">10000</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">Exit-flagged nodes for BEGIN_DIR requests</td>
+    <td class="ic">0</td>
+  </tr>
+  <tr>
+    <td class="ic"></td>
+    <td class="ic">Guard+Exit-flagged nodes for BEGIN_DIR requests</td>
+    <td class="ic">571</td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="bwauthstatus">
+<h3><a href="#bwauthstatus" class="anchor">Bandwidth scanner status</a></h3>
+<p>
+  You can also view <a href="graphs.html">historical Bandwidth Authority graphs</a>.
+</p>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="640">
+  </colgroup>
+  <tr>
+    <td>moria1</td>
+    <td>9600 Measured values in w lines</td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>9679 Measured values in w lines</td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>9661 Measured values in w lines</td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>9641 Measured values in w lines</td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td class="oiv">Missing bwauth values in vote</td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>9596 Measured values in w lines</td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td class="oiv">Missing bwauth values in vote</td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="bwauthinfo">
+<h3><a href="#bwauthinfo" class="anchor">Bandwidth scanner information</a></h3>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="640">
+  </colgroup>
+  <tr>
+    <td>moria1</td>
+    <td>timestamp=1773894948 (2026-03-19 04:35:48) version=1.9.0 destinations_countries=US dirauth_nickname=moria1 earliest_bandwidth=2026-02-19T04:36:21 file_created=2026-03-19T04:35:58 generator_started=2026-03-13T16:24:13 latest_bandwidth=2026-03-19T04:35:48 minimum_number_eligible_relays=5716 minimum_percent_eligible_relays=60 mu=845526 muf=1475858 number_consensus_relays=9527 number_eligible_relays=10990 percent_eligible_relays=115 recent_consensus_count=120 recent_measurements_excluded_error_count=456 recent_measurements_excluded_few_count=0 recent_measurements_excluded_near_count=0 recent_measurements_excluded_old_count=0 recent_priority_list_count=47 recent_priority_relay_count=22400 scanner_country=US software=sbws software_version=1.9.0 time_to_report_half_network=1048563 (291.27 hours) tor_version=0.4.8.22 sha256=QJGMSF98yzf1+zkGJ3vkOjgHMqBipbFD+2QeTn6rEh8 </td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>timestamp=1773895023 (2026-03-19 04:37:03) version=1.9.0 destinations_countries=AT dirauth_nickname=tor26 earliest_bandwidth=2026-02-19T04:37:36 file_created=2026-03-19T04:37:12 generator_started=2026-03-15T06:12:46 latest_bandwidth=2026-03-19T04:37:03 minimum_number_eligible_relays=5716 minimum_percent_eligible_relays=60 mu=2542996 muf=3367358 number_consensus_relays=9527 number_eligible_relays=11051 percent_eligible_relays=116 recent_consensus_count=95 recent_measurements_excluded_error_count=364 recent_measurements_excluded_few_count=0 recent_measurements_excluded_near_count=0 recent_measurements_excluded_old_count=0 recent_priority_list_count=43 recent_priority_relay_count=20528 scanner_country=AT software=sbws software_version=1.9.0 time_to_report_half_network=1042775 (289.66 hours) tor_version=0.4.8.16 sha256=AP585oiqaXbk8AN3RVFS95zi6dVkkeAv/zc/aOXCpe8 </td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>timestamp=1773895193 (2026-03-19 04:39:53) version=1.9.0 destinations_countries=DE dirauth_nickname=gabelmoo earliest_bandwidth=2026-02-19T04:40:37 file_created=2026-03-19T04:40:15 generator_started=2026-03-13T18:24:42 latest_bandwidth=2026-03-19T04:39:53 minimum_number_eligible_relays=5716 minimum_percent_eligible_relays=60 mu=2607177 muf=3446653 number_consensus_relays=9527 number_eligible_relays=11058 percent_eligible_relays=116 recent_consensus_count=120 recent_measurements_excluded_error_count=398 recent_measurements_excluded_few_count=0 recent_measurements_excluded_near_count=0 recent_measurements_excluded_old_count=0 recent_priority_list_count=55 recent_priority_relay_count=26207 scanner_country=DE software=sbws software_version=1.9.0 time_to_report_half_network=1042110 (289.48 hours) tor_version=0.4.9.5 sha256=eV/M8xMRWZUSEyGPRwUpCGsq8ae3tP+ejoCDfrE4t7k </td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>timestamp=1773892061 (2026-03-19 03:47:41) version=1.9.0 destinations_countries=NL dirauth_nickname=maatuska earliest_bandwidth=2026-02-19T03:50:46 file_created=2026-03-19T03:50:43 generator_started=2026-03-14T06:40:16 latest_bandwidth=2026-03-19T03:47:41 minimum_number_eligible_relays=5717 minimum_percent_eligible_relays=60 mu=2645771 muf=3503998 number_consensus_relays=9529 number_eligible_relays=9768 percent_eligible_relays=103 recent_consensus_count=117 recent_measurements_excluded_error_count=294 recent_measurements_excluded_few_count=0 recent_measurements_excluded_near_count=0 recent_measurements_excluded_old_count=0 recent_priority_list_count=120 recent_priority_relay_count=68611 scanner_country=SE software=sbws software_version=2.2.0 time_to_report_half_network=1179914 (327.75 hours) tor_version=0.4.9.5 sha256=8iozaX2CcYLyg3cGZ/Mpt82uUTkI8MZBPhC7/dxJdm4 </td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td>sha256=47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU </td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>timestamp=1773895009 (2026-03-19 04:36:49) version=1.9.0 destinations_countries=US dirauth_nickname=bastet earliest_bandwidth=2026-02-19T04:37:37 file_created=2026-03-19T04:37:28 generator_started=2026-03-17T16:42:49 latest_bandwidth=2026-03-19T04:36:49 minimum_number_eligible_relays=5716 minimum_percent_eligible_relays=60 mu=734347 muf=1145942 number_consensus_relays=9527 number_eligible_relays=10883 percent_eligible_relays=114 recent_consensus_count=36 recent_measurements_excluded_error_count=405 recent_measurements_excluded_few_count=0 recent_measurements_excluded_near_count=0 recent_measurements_excluded_old_count=0 recent_priority_list_count=14 recent_priority_relay_count=6673 scanner_country=US software=sbws software_version=1.9.0 time_to_report_half_network=1058865 (294.13 hours) tor_version=0.4.9.5 sha256=RHTeanlzJXxJxdxZOYKdUD0eTxOO+k9R4XzrLgg+G5A </td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td></td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="fallbackdirstatus">
+<h3><a href="#fallbackdirstatus" class="anchor">Fallback Directory status</a></h3>
+<p>
+  You can also view <a href="graphs.html">historical Fallback Directory graphs</a>.
+</p>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="640">
+  </colgroup>
+  <tr>
+    <td>Running</td>
+    <td>179</td>
+  </tr>
+  <tr>
+    <td>Not Running</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Missing</td>
+    <td>19</td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="authorityversions">
+<h3><a href="#authorityversions" class="anchor">Authority versions</a></h3>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="640">
+  </colgroup>
+  <tr>
+    <td>moria1</td>
+    <td>0.4.9.4-rc-dev</td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>0.4.9.5</td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td>0.4.9.5</td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td>0.4.9.5</td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td>0.4.9.5</td>
+  </tr>
+  <tr>
+    <td>serge</td>
+    <td>0.4.9.5</td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>0.4.9.5</td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td>0.4.9.5</td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>0.4.9.5</td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>0.4.8.22</td>
+  </tr>
+</table>
+<br>
+<p><i>Note that this list of relays with the Authority flag may be different from the list of v3 directory authorities!</i></p>
+<br>
+
+
+ <!-- ================================================================= --><a name="downloadstats">
+<h3><a href="#downloadstats" class="anchor">Consensus download statistics</a></h3>
+<br>
+<p>The following table contains statistics on consensus download times in milliseconds over the last 7 days:</p>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="100">
+    <col width="100">
+    <col width="100">
+    <col width="100">
+    <col width="100">
+    <col width="100">
+  </colgroup>
+  <tr><th>Authority</th>
+    <th>Minimum</th>
+    <th>1st Quartile</th>
+    <th>Median</th>
+    <th>3rd Quartile</th>
+    <th>Maximum</th>
+    <th>Timeouts</th>
+  </tr>
+  <tr>
+    <td>moria1</td>
+    <td>978</td>
+    <td>1006</td>
+    <td>1068</td>
+    <td>5105</td>
+    <td>6523</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td>345</td>
+    <td>376</td>
+    <td>408</td>
+    <td>4656</td>
+    <td>5861</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td>337</td>
+    <td>374</td>
+    <td>405</td>
+    <td>434</td>
+    <td>5768</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td>324</td>
+    <td>348</td>
+    <td>390</td>
+    <td>442</td>
+    <td>4985</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td>421</td>
+    <td>472</td>
+    <td>526</td>
+    <td>566</td>
+    <td>4806</td>
+    <td>5</td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td>492</td>
+    <td>522</td>
+    <td>616</td>
+    <td>670</td>
+    <td>4459</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td>979</td>
+    <td>1110</td>
+    <td>1162</td>
+    <td>1478</td>
+    <td>5403</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td>1372</td>
+    <td>1406</td>
+    <td>1526</td>
+    <td>1575</td>
+    <td>2902</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td>1280</td>
+    <td>1463</td>
+    <td>1528</td>
+    <td>1655</td>
+    <td>13882</td>
+    <td>3</td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="vote">
+<h3><a href="#vote" class="anchor">Validity of votes</a></h3>
+<br>
+<p>This table monitors the votes each authority receives from other authorities.</p>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="630">
+  </colgroup>
+  <tr>
+    <td><b>Sender</b></td>
+    <td><b>Receiver</b></td>
+<tr>
+<td>moria1</td>
+<td>
+<a class="" href = "http://128.31.0.24:9231/tor/status-vote/current/F533C81CEF0BC0267857C99B2F471ADF249FA232.z" title = "OK">moria1</a> 
+<a class="" href = "http://217.196.147.77:80/tor/status-vote/current/F533C81CEF0BC0267857C99B2F471ADF249FA232.z" title = "OK">tor26</a> 
+<a class="" href = "http://45.66.35.11:80/tor/status-vote/current/F533C81CEF0BC0267857C99B2F471ADF249FA232.z" title = "OK">dizum</a> 
+<a class="" href = "http://131.188.40.189:80/tor/status-vote/current/F533C81CEF0BC0267857C99B2F471ADF249FA232.z" title = "OK">gabelmoo</a> 
+<a class="" href = "http://193.23.244.244:80/tor/status-vote/current/F533C81CEF0BC0267857C99B2F471ADF249FA232.z" title = "OK">dannenberg</a> 
+<a class="" href = "http://171.25.193.9:443/tor/status-vote/current/F533C81CEF0BC0267857C99B2F471ADF249FA232.z" title = "OK">maatuska</a> 
+<a class="" href = "http://199.58.81.140:80/tor/status-vote/current/F533C81CEF0BC0267857C99B2F471ADF249FA232.z" title = "OK">longclaw</a> 
+<a class="" href = "http://204.13.164.118:80/tor/status-vote/current/F533C81CEF0BC0267857C99B2F471ADF249FA232.z" title = "OK">bastet</a> 
+<a class="" href = "http://216.218.219.41:80/tor/status-vote/current/F533C81CEF0BC0267857C99B2F471ADF249FA232.z" title = "OK">faravahar</a> 
+</td></tr>
+<tr>
+<td>tor26</td>
+<td>
+<a class="oiv" href = "http://128.31.0.24:9231/tor/status-vote/current/14C131DFC5C6F93646BE72FA1401C02A8DF2E8B4.z" title = "Response should begin with HTTP success, but was 'HTTP/1.0 404 Not found'">moria1</a> 
+<a class="oiv" href = "http://217.196.147.77:80/tor/status-vote/current/14C131DFC5C6F93646BE72FA1401C02A8DF2E8B4.z" title = "Response should begin with HTTP success, but was 'HTTP/1.0 404 Not found'">tor26</a> 
+<a class="oiv" href = "http://45.66.35.11:80/tor/status-vote/current/14C131DFC5C6F93646BE72FA1401C02A8DF2E8B4.z" title = "Response should begin with HTTP success, but was 'HTTP/1.0 404 Not found'">dizum</a> 
+<a class="oiv" href = "http://131.188.40.189:80/tor/status-vote/current/14C131DFC5C6F93646BE72FA1401C02A8DF2E8B4.z" title = "Response should begin with HTTP success, but was 'HTTP/1.0 404 Not found'">gabelmoo</a> 
+<a class="oiv" href = "http://193.23.244.244:80/tor/status-vote/current/14C131DFC5C6F93646BE72FA1401C02A8DF2E8B4.z" title = "Response should begin with HTTP success, but was 'HTTP/1.0 404 Not found'">dannenberg</a> 
+<a class="oiv" href = "http://171.25.193.9:443/tor/status-vote/current/14C131DFC5C6F93646BE72FA1401C02A8DF2E8B4.z" title = "Response should begin with HTTP success, but was 'HTTP/1.0 404 Not found'">maatuska</a> 
+<a class="oiv" href = "http://199.58.81.140:80/tor/status-vote/current/14C131DFC5C6F93646BE72FA1401C02A8DF2E8B4.z" title = "Response should begin with HTTP success, but was 'HTTP/1.0 404 Not found'">longclaw</a> 
+<a class="oiv" href = "http://204.13.164.118:80/tor/status-vote/current/14C131DFC5C6F93646BE72FA1401C02A8DF2E8B4.z" title = "Response should begin with HTTP success, but was 'HTTP/1.0 404 Not found'">bastet</a> 
+<a class="oiv" href = "http://216.218.219.41:80/tor/status-vote/current/14C131DFC5C6F93646BE72FA1401C02A8DF2E8B4.z" title = "Response should begin with HTTP success, but was 'HTTP/1.0 404 Not found'">faravahar</a> 
+</td></tr>
+<tr>
+<td>dizum</td>
+<td>
+<a class="" href = "http://128.31.0.24:9231/tor/status-vote/current/E8A9C45EDE6D711294FADF8E7951F4DE6CA56B58.z" title = "OK">moria1</a> 
+<a class="" href = "http://217.196.147.77:80/tor/status-vote/current/E8A9C45EDE6D711294FADF8E7951F4DE6CA56B58.z" title = "OK">tor26</a> 
+<a class="" href = "http://45.66.35.11:80/tor/status-vote/current/E8A9C45EDE6D711294FADF8E7951F4DE6CA56B58.z" title = "OK">dizum</a> 
+<a class="" href = "http://131.188.40.189:80/tor/status-vote/current/E8A9C45EDE6D711294FADF8E7951F4DE6CA56B58.z" title = "OK">gabelmoo</a> 
+<a class="" href = "http://193.23.244.244:80/tor/status-vote/current/E8A9C45EDE6D711294FADF8E7951F4DE6CA56B58.z" title = "OK">dannenberg</a> 
+<a class="" href = "http://171.25.193.9:443/tor/status-vote/current/E8A9C45EDE6D711294FADF8E7951F4DE6CA56B58.z" title = "OK">maatuska</a> 
+<a class="" href = "http://199.58.81.140:80/tor/status-vote/current/E8A9C45EDE6D711294FADF8E7951F4DE6CA56B58.z" title = "OK">longclaw</a> 
+<a class="" href = "http://204.13.164.118:80/tor/status-vote/current/E8A9C45EDE6D711294FADF8E7951F4DE6CA56B58.z" title = "OK">bastet</a> 
+<a class="" href = "http://216.218.219.41:80/tor/status-vote/current/E8A9C45EDE6D711294FADF8E7951F4DE6CA56B58.z" title = "OK">faravahar</a> 
+</td></tr>
+<tr>
+<td>gabelmoo</td>
+<td>
+<a class="" href = "http://128.31.0.24:9231/tor/status-vote/current/ED03BB616EB2F60BEC80151114BB25CEF515B226.z" title = "OK">moria1</a> 
+<a class="" href = "http://217.196.147.77:80/tor/status-vote/current/ED03BB616EB2F60BEC80151114BB25CEF515B226.z" title = "OK">tor26</a> 
+<a class="" href = "http://45.66.35.11:80/tor/status-vote/current/ED03BB616EB2F60BEC80151114BB25CEF515B226.z" title = "OK">dizum</a> 
+<a class="" href = "http://131.188.40.189:80/tor/status-vote/current/ED03BB616EB2F60BEC80151114BB25CEF515B226.z" title = "OK">gabelmoo</a> 
+<a class="" href = "http://193.23.244.244:80/tor/status-vote/current/ED03BB616EB2F60BEC80151114BB25CEF515B226.z" title = "OK">dannenberg</a> 
+<a class="" href = "http://171.25.193.9:443/tor/status-vote/current/ED03BB616EB2F60BEC80151114BB25CEF515B226.z" title = "OK">maatuska</a> 
+<a class="" href = "http://199.58.81.140:80/tor/status-vote/current/ED03BB616EB2F60BEC80151114BB25CEF515B226.z" title = "OK">longclaw</a> 
+<a class="" href = "http://204.13.164.118:80/tor/status-vote/current/ED03BB616EB2F60BEC80151114BB25CEF515B226.z" title = "OK">bastet</a> 
+<a class="" href = "http://216.218.219.41:80/tor/status-vote/current/ED03BB616EB2F60BEC80151114BB25CEF515B226.z" title = "OK">faravahar</a> 
+</td></tr>
+<tr>
+<td>dannenberg</td>
+<td>
+<a class="" href = "http://128.31.0.24:9231/tor/status-vote/current/0232AF901C31A04EE9848595AF9BB7620D4C5B2E.z" title = "OK">moria1</a> 
+<a class="" href = "http://217.196.147.77:80/tor/status-vote/current/0232AF901C31A04EE9848595AF9BB7620D4C5B2E.z" title = "OK">tor26</a> 
+<a class="" href = "http://45.66.35.11:80/tor/status-vote/current/0232AF901C31A04EE9848595AF9BB7620D4C5B2E.z" title = "OK">dizum</a> 
+<a class="" href = "http://131.188.40.189:80/tor/status-vote/current/0232AF901C31A04EE9848595AF9BB7620D4C5B2E.z" title = "OK">gabelmoo</a> 
+<a class="" href = "http://193.23.244.244:80/tor/status-vote/current/0232AF901C31A04EE9848595AF9BB7620D4C5B2E.z" title = "OK">dannenberg</a> 
+<a class="" href = "http://171.25.193.9:443/tor/status-vote/current/0232AF901C31A04EE9848595AF9BB7620D4C5B2E.z" title = "OK">maatuska</a> 
+<a class="" href = "http://199.58.81.140:80/tor/status-vote/current/0232AF901C31A04EE9848595AF9BB7620D4C5B2E.z" title = "OK">longclaw</a> 
+<a class="" href = "http://204.13.164.118:80/tor/status-vote/current/0232AF901C31A04EE9848595AF9BB7620D4C5B2E.z" title = "OK">bastet</a> 
+<a class="" href = "http://216.218.219.41:80/tor/status-vote/current/0232AF901C31A04EE9848595AF9BB7620D4C5B2E.z" title = "OK">faravahar</a> 
+</td></tr>
+<tr>
+<td>maatuska</td>
+<td>
+<a class="" href = "http://128.31.0.24:9231/tor/status-vote/current/49015F787433103580E3B66A1707A00E60F2D15B.z" title = "OK">moria1</a> 
+<a class="" href = "http://217.196.147.77:80/tor/status-vote/current/49015F787433103580E3B66A1707A00E60F2D15B.z" title = "OK">tor26</a> 
+<a class="" href = "http://45.66.35.11:80/tor/status-vote/current/49015F787433103580E3B66A1707A00E60F2D15B.z" title = "OK">dizum</a> 
+<a class="" href = "http://131.188.40.189:80/tor/status-vote/current/49015F787433103580E3B66A1707A00E60F2D15B.z" title = "OK">gabelmoo</a> 
+<a class="" href = "http://193.23.244.244:80/tor/status-vote/current/49015F787433103580E3B66A1707A00E60F2D15B.z" title = "OK">dannenberg</a> 
+<a class="" href = "http://171.25.193.9:443/tor/status-vote/current/49015F787433103580E3B66A1707A00E60F2D15B.z" title = "OK">maatuska</a> 
+<a class="" href = "http://199.58.81.140:80/tor/status-vote/current/49015F787433103580E3B66A1707A00E60F2D15B.z" title = "OK">longclaw</a> 
+<a class="" href = "http://204.13.164.118:80/tor/status-vote/current/49015F787433103580E3B66A1707A00E60F2D15B.z" title = "OK">bastet</a> 
+<a class="" href = "http://216.218.219.41:80/tor/status-vote/current/49015F787433103580E3B66A1707A00E60F2D15B.z" title = "OK">faravahar</a> 
+</td></tr>
+<tr>
+<td>longclaw</td>
+<td>
+<a class="" href = "http://128.31.0.24:9231/tor/status-vote/current/23D15D965BC35114467363C165C4F724B64B4F66.z" title = "OK">moria1</a> 
+<a class="" href = "http://217.196.147.77:80/tor/status-vote/current/23D15D965BC35114467363C165C4F724B64B4F66.z" title = "OK">tor26</a> 
+<a class="" href = "http://45.66.35.11:80/tor/status-vote/current/23D15D965BC35114467363C165C4F724B64B4F66.z" title = "OK">dizum</a> 
+<a class="" href = "http://131.188.40.189:80/tor/status-vote/current/23D15D965BC35114467363C165C4F724B64B4F66.z" title = "OK">gabelmoo</a> 
+<a class="" href = "http://193.23.244.244:80/tor/status-vote/current/23D15D965BC35114467363C165C4F724B64B4F66.z" title = "OK">dannenberg</a> 
+<a class="" href = "http://171.25.193.9:443/tor/status-vote/current/23D15D965BC35114467363C165C4F724B64B4F66.z" title = "OK">maatuska</a> 
+<a class="" href = "http://199.58.81.140:80/tor/status-vote/current/23D15D965BC35114467363C165C4F724B64B4F66.z" title = "OK">longclaw</a> 
+<a class="" href = "http://204.13.164.118:80/tor/status-vote/current/23D15D965BC35114467363C165C4F724B64B4F66.z" title = "OK">bastet</a> 
+<a class="" href = "http://216.218.219.41:80/tor/status-vote/current/23D15D965BC35114467363C165C4F724B64B4F66.z" title = "OK">faravahar</a> 
+</td></tr>
+<tr>
+<td>bastet</td>
+<td>
+<a class="" href = "http://128.31.0.24:9231/tor/status-vote/current/27102BC123E7AF1D4741AE047E160C91ADC76B21.z" title = "OK">moria1</a> 
+<a class="" href = "http://217.196.147.77:80/tor/status-vote/current/27102BC123E7AF1D4741AE047E160C91ADC76B21.z" title = "OK">tor26</a> 
+<a class="" href = "http://45.66.35.11:80/tor/status-vote/current/27102BC123E7AF1D4741AE047E160C91ADC76B21.z" title = "OK">dizum</a> 
+<a class="" href = "http://131.188.40.189:80/tor/status-vote/current/27102BC123E7AF1D4741AE047E160C91ADC76B21.z" title = "OK">gabelmoo</a> 
+<a class="" href = "http://193.23.244.244:80/tor/status-vote/current/27102BC123E7AF1D4741AE047E160C91ADC76B21.z" title = "OK">dannenberg</a> 
+<a class="" href = "http://171.25.193.9:443/tor/status-vote/current/27102BC123E7AF1D4741AE047E160C91ADC76B21.z" title = "OK">maatuska</a> 
+<a class="" href = "http://199.58.81.140:80/tor/status-vote/current/27102BC123E7AF1D4741AE047E160C91ADC76B21.z" title = "OK">longclaw</a> 
+<a class="" href = "http://204.13.164.118:80/tor/status-vote/current/27102BC123E7AF1D4741AE047E160C91ADC76B21.z" title = "OK">bastet</a> 
+<a class="" href = "http://216.218.219.41:80/tor/status-vote/current/27102BC123E7AF1D4741AE047E160C91ADC76B21.z" title = "OK">faravahar</a> 
+</td></tr>
+<tr>
+<td>faravahar</td>
+<td>
+<a class="" href = "http://128.31.0.24:9231/tor/status-vote/current/70849B868D606BAECFB6128C5E3D782029AA394F.z" title = "OK">moria1</a> 
+<a class="" href = "http://217.196.147.77:80/tor/status-vote/current/70849B868D606BAECFB6128C5E3D782029AA394F.z" title = "OK">tor26</a> 
+<a class="" href = "http://45.66.35.11:80/tor/status-vote/current/70849B868D606BAECFB6128C5E3D782029AA394F.z" title = "OK">dizum</a> 
+<a class="" href = "http://131.188.40.189:80/tor/status-vote/current/70849B868D606BAECFB6128C5E3D782029AA394F.z" title = "OK">gabelmoo</a> 
+<a class="" href = "http://193.23.244.244:80/tor/status-vote/current/70849B868D606BAECFB6128C5E3D782029AA394F.z" title = "OK">dannenberg</a> 
+<a class="" href = "http://171.25.193.9:443/tor/status-vote/current/70849B868D606BAECFB6128C5E3D782029AA394F.z" title = "OK">maatuska</a> 
+<a class="" href = "http://199.58.81.140:80/tor/status-vote/current/70849B868D606BAECFB6128C5E3D782029AA394F.z" title = "OK">longclaw</a> 
+<a class="" href = "http://204.13.164.118:80/tor/status-vote/current/70849B868D606BAECFB6128C5E3D782029AA394F.z" title = "OK">bastet</a> 
+<a class="" href = "http://216.218.219.41:80/tor/status-vote/current/70849B868D606BAECFB6128C5E3D782029AA394F.z" title = "OK">faravahar</a> 
+</td></tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= --><a name="overlap">
+<h3><a href="#overlap" class="anchor">Overlap between votes and consensus</a></h3>
+<br>
+<p>The semantics of columns is as follows:</p>
+<ul>
+  <li><b>In vote and consensus:</b> Flag in vote matches flag in consensus, or relay is not listed in consensus (because it doesn't have the Running flag)</li>
+  <li><b><span class="oiv">Only in vote:</span></b> Flag in vote, but missing in the consensus, because there was no majority for the flag or the flag was invalidated (e.g., Named gets invalidated by Unnamed)</li>
+  <li><b><span class="oic">Only in consensus:</span></b> Flag in consensus, but missing in a vote of a directory authority voting on this flag.</li>
+</ul>
+<br>
+<table border="0" cellpadding="4" cellspacing="0" summary="">
+  <colgroup>
+    <col width="160">
+    <col width="210">
+    <col width="210">
+    <col width="210">
+  </colgroup>
+  <tr>
+    <td></td>
+    <td><b>Only in vote</b></td>    <td><b>In vote and consensus</b></td>    <td><b>Only in consensus</b></td>
+  <tr>
+    <td>moria1</td>
+    <td></td>
+    <td>10 Authority</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>97 BadExit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 1 Exit</td>
+    <td>2731 Exit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 9 Fast</td>
+    <td>8502 Fast</td>
+    <td><span class="oict">!</span><span class="oic">810 Fast</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 190 Guard</td>
+    <td>4946 Guard</td>
+    <td><span class="oict">!</span><span class="oic">1196 Guard</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 178 HSDir</td>
+    <td>974 HSDir</td>
+    <td><span class="oict">!</span><span class="oic">4451 HSDir</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>90 MiddleOnly</td>
+    <td><span class="oict">!</span><span class="oic">1 MiddleOnly</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>8635 Running</td>
+    <td><span class="oict">!</span><span class="oic">881 Running</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 725 Stable</td>
+    <td>8164 Stable</td>
+    <td><span class="oict">!</span><span class="oic">722 Stable</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 35 StaleDesc</td>
+    <td>44 StaleDesc</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>5 Sybil</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 1 V2Dir</td>
+    <td>8317 V2Dir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9769 Valid</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>4569 ReachableIPv6</td>
+    <td><span class="oict">!</span><span class="oic">38 ReachableIPv6</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>0 NoIPv6Consensus</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>180 FallbackDir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>28 Unmeasured</td>
+    <td><span class="oict">!</span><span class="oic">6 Unmeasured</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 43 DescriptorMismatch</td>
+    <td>0 DescriptorMismatch</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>tor26</td>
+    <td></td>
+    <td>10 Authority</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>97 BadExit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>2801 Exit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 11 Fast</td>
+    <td>9128 Fast</td>
+    <td><span class="oict">!</span><span class="oic">201 Fast</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 40 Guard</td>
+    <td>5649 Guard</td>
+    <td><span class="oict">!</span><span class="oic">501 Guard</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 50 HSDir</td>
+    <td>5329 HSDir</td>
+    <td><span class="oict">!</span><span class="oic">97 HSDir</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>91 MiddleOnly</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9334 Running</td>
+    <td><span class="oict">!</span><span class="oic">196 Running</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 68 Stable</td>
+    <td>8516 Stable</td>
+    <td><span class="oict">!</span><span class="oic">186 Stable</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 13 StaleDesc</td>
+    <td>46 StaleDesc</td>
+    <td><span class="oict">!</span><span class="oic">1 StaleDesc</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>5 Sybil</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>8465 V2Dir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9917 Valid</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>4452 ReachableIPv6</td>
+    <td><span class="oict">!</span><span class="oic">149 ReachableIPv6</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>0 NoIPv6Consensus</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>180 FallbackDir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>29 Unmeasured</td>
+    <td><span class="oict">!</span><span class="oic">6 Unmeasured</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 29 DescriptorMismatch</td>
+    <td>0 DescriptorMismatch</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>dizum</td>
+    <td></td>
+    <td>10 Authority</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 90 Exit</td>
+    <td>4164 Exit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 249 Fast</td>
+    <td>9424 Fast</td>
+    <td><span class="oict">!</span><span class="oic">6 Fast</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 348 Guard</td>
+    <td>6065 Guard</td>
+    <td><span class="oict">!</span><span class="oic">97 Guard</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 253 HSDir</td>
+    <td>5414 HSDir</td>
+    <td><span class="oict">!</span><span class="oic">56 HSDir</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>0 MiddleOnly</td>
+    <td><span class="oict">!</span><span class="oic">91 MiddleOnly</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>10382 Running</td>
+    <td><span class="oict">!</span><span class="oic">32 Running</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 108 Stable</td>
+    <td>8847 Stable</td>
+    <td><span class="oict">!</span><span class="oic">68 Stable</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 2 StaleDesc</td>
+    <td>81 StaleDesc</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>5 Sybil</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 56 V2Dir</td>
+    <td>9976 V2Dir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>11429 Valid</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>4614 ReachableIPv6</td>
+    <td><span class="oict">!</span><span class="oic">13 ReachableIPv6</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>0 NoIPv6Consensus</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>180 FallbackDir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>35 Unmeasured</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 4 DescriptorMismatch</td>
+    <td>0 DescriptorMismatch</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>gabelmoo</td>
+    <td></td>
+    <td>10 Authority</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>97 BadExit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>2785 Exit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 12 Fast</td>
+    <td>9094 Fast</td>
+    <td><span class="oict">!</span><span class="oic">238 Fast</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 36 Guard</td>
+    <td>5612 Guard</td>
+    <td><span class="oict">!</span><span class="oic">538 Guard</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 45 HSDir</td>
+    <td>5308 HSDir</td>
+    <td><span class="oict">!</span><span class="oic">119 HSDir</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>91 MiddleOnly</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9489 Running</td>
+    <td><span class="oict">!</span><span class="oic">26 Running</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 58 Stable</td>
+    <td>8624 Stable</td>
+    <td><span class="oict">!</span><span class="oic">77 Stable</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 1 StaleDesc</td>
+    <td>47 StaleDesc</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>5 Sybil</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>8448 V2Dir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9901 Valid</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>4601 ReachableIPv6</td>
+    <td><span class="oict">!</span><span class="oic">2 ReachableIPv6</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>0 NoIPv6Consensus</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>180 FallbackDir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>31 Unmeasured</td>
+    <td><span class="oict">!</span><span class="oic">3 Unmeasured</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 2 DescriptorMismatch</td>
+    <td>0 DescriptorMismatch</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>dannenberg</td>
+    <td></td>
+    <td>10 Authority</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 2 Exit</td>
+    <td>2846 Exit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 249 Fast</td>
+    <td>9354 Fast</td>
+    <td><span class="oict">!</span><span class="oic">5 Fast</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 146 Guard</td>
+    <td>4644 Guard</td>
+    <td><span class="oict">!</span><span class="oic">1497 Guard</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 119 HSDir</td>
+    <td>4488 HSDir</td>
+    <td><span class="oict">!</span><span class="oic">938 HSDir</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>89 MiddleOnly</td>
+    <td><span class="oict">!</span><span class="oic">2 MiddleOnly</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9483 Running</td>
+    <td><span class="oict">!</span><span class="oic">65 Running</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 14 Stable</td>
+    <td>6692 Stable</td>
+    <td><span class="oict">!</span><span class="oic">1994 Stable</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 9 StaleDesc</td>
+    <td>49 StaleDesc</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>5 Sybil</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 2 V2Dir</td>
+    <td>8514 V2Dir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9967 Valid</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>4593 ReachableIPv6</td>
+    <td><span class="oict">!</span><span class="oic">9 ReachableIPv6</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>0 NoIPv6Consensus</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>180 FallbackDir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>35 Unmeasured</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 15 DescriptorMismatch</td>
+    <td>0 DescriptorMismatch</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>maatuska</td>
+    <td></td>
+    <td>10 Authority</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>2784 Exit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 27 Fast</td>
+    <td>9191 Fast</td>
+    <td><span class="oict">!</span><span class="oic">119 Fast</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 38 Guard</td>
+    <td>5520 Guard</td>
+    <td><span class="oict">!</span><span class="oic">630 Guard</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 101 HSDir</td>
+    <td>5334 HSDir</td>
+    <td><span class="oict">!</span><span class="oic">92 HSDir</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>90 MiddleOnly</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9486 Running</td>
+    <td><span class="oict">!</span><span class="oic">37 Running</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 60 Stable</td>
+    <td>8601 Stable</td>
+    <td><span class="oict">!</span><span class="oic">96 Stable</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 4 StaleDesc</td>
+    <td>46 StaleDesc</td>
+    <td><span class="oict">!</span><span class="oic">1 StaleDesc</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>5 Sybil</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>8446 V2Dir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9897 Valid</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>4591 ReachableIPv6</td>
+    <td><span class="oict">!</span><span class="oic">10 ReachableIPv6</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>0 NoIPv6Consensus</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>180 FallbackDir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>16 Unmeasured</td>
+    <td><span class="oict">!</span><span class="oic">18 Unmeasured</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 17 DescriptorMismatch</td>
+    <td>0 DescriptorMismatch</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>longclaw</td>
+    <td></td>
+    <td>10 Authority</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>97 BadExit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>2789 Exit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 5 Fast</td>
+    <td>9161 Fast</td>
+    <td><span class="oict">!</span><span class="oic">141 Fast</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 154 Guard</td>
+    <td>5869 Guard</td>
+    <td><span class="oict">!</span><span class="oic">283 Guard</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 174 HSDir</td>
+    <td>5370 HSDir</td>
+    <td><span class="oict">!</span><span class="oic">57 HSDir</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>91 MiddleOnly</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9543 Running</td>
+    <td><span class="oict">!</span><span class="oic">11 Running</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 212 Stable</td>
+    <td>8687 Stable</td>
+    <td><span class="oict">!</span><span class="oic">43 Stable</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 1 StaleDesc</td>
+    <td>47 StaleDesc</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>5 Sybil</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>8452 V2Dir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9905 Valid</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>180 FallbackDir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>35 Unmeasured</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 1 DescriptorMismatch</td>
+    <td>0 DescriptorMismatch</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>bastet</td>
+    <td></td>
+    <td>10 Authority</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>2785 Exit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 59 Fast</td>
+    <td>9257 Fast</td>
+    <td><span class="oict">!</span><span class="oic">77 Fast</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 166 Guard</td>
+    <td>5865 Guard</td>
+    <td><span class="oict">!</span><span class="oic">286 Guard</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 46 HSDir</td>
+    <td>5135 HSDir</td>
+    <td><span class="oict">!</span><span class="oic">292 HSDir</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>91 MiddleOnly</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9247 Running</td>
+    <td><span class="oict">!</span><span class="oic">265 Running</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 20 Stable</td>
+    <td>8372 Stable</td>
+    <td><span class="oict">!</span><span class="oic">329 Stable</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 10 StaleDesc</td>
+    <td>47 StaleDesc</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>5 Sybil</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>8449 V2Dir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9902 Valid</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>4595 ReachableIPv6</td>
+    <td><span class="oict">!</span><span class="oic">8 ReachableIPv6</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>0 NoIPv6Consensus</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>180 FallbackDir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>33 Unmeasured</td>
+    <td><span class="oict">!</span><span class="oic">1 Unmeasured</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 10 DescriptorMismatch</td>
+    <td>0 DescriptorMismatch</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>faravahar</td>
+    <td></td>
+    <td>10 Authority</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>97 BadExit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>2797 Exit</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 248 Fast</td>
+    <td>9348 Fast</td>
+    <td><span class="oict">!</span><span class="oic">6 Fast</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 256 Guard</td>
+    <td>6108 Guard</td>
+    <td><span class="oict">!</span><span class="oic">45 Guard</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 149 HSDir</td>
+    <td>5377 HSDir</td>
+    <td><span class="oict">!</span><span class="oic">51 HSDir</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>91 MiddleOnly</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9482 Running</td>
+    <td><span class="oict">!</span><span class="oic">44 Running</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 30 Stable</td>
+    <td>8615 Stable</td>
+    <td><span class="oict">!</span><span class="oic">88 Stable</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 14 StaleDesc</td>
+    <td>45 StaleDesc</td>
+    <td><span class="oict">!</span><span class="oic">2 StaleDesc</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>5 Sybil</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>8459 V2Dir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>9912 Valid</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>4587 ReachableIPv6</td>
+    <td><span class="oict">!</span><span class="oic">17 ReachableIPv6</span></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>0 NoIPv6Consensus</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>180 FallbackDir</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>35 Unmeasured</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td class="oiv"> 32 DescriptorMismatch</td>
+    <td>0 DescriptorMismatch</td>
+    <td></td>
+  </tr>
+</table>
+<br>
+
+
+ <!-- ================================================================= -->

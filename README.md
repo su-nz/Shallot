@@ -1,23 +1,62 @@
-# Shallot: Tor Consensus Flag Watcher for Discord
+# Shallot: Tor Consensus Health Watcher for Discord
 
-Shallot is a lightweight Discord bot that monitors Tor consensus health data and sends alerts when any known-flags value changes.
+Shallot is a lightweight Discord bot that watches the Tor consensus health page and tells you, in plain language, when something changes or goes wrong.
 
-It polls the Tor consensus page on a schedule (default: every 10 minutes), compares the latest snapshot against the previous baseline, and posts a message only when there is a real change.
+It polls the page on a schedule (default: every 10 minutes), compares the result with the previous snapshot, and posts a colour-coded alert only when there is something worth reading.
 
 ## Why this project
 
-- Detects known-flags changes automatically
-- Avoids noisy messages by alerting only on diffs
+- Alerts explain what changed, what it means, and link to the relevant section
+- Watches more than known-flags: signatures, votes, bandwidth scanners, key expiry, clock skew, relay count, versions and consensus parameters
+- Ongoing problems are reported once when they start and once when they recover, with the duration
+- Slash commands to check the current state on demand
+- Track individual relays and get notified when they go offline or lose flags
+- Survives restarts: the baseline is saved to disk, so changes during downtime are still reported
 - Designed for simple self-hosting on Ubuntu servers
-- Open-source friendly structure and configuration
 
 ## How it works
 
-1. Fetches the HTML page from consensus-health.torproject.org.
-2. Parses the Known flags table.
-3. Builds a snapshot of authority -> flags.
-4. Compares with the previous snapshot.
-5. Sends a Discord alert when any authority or flag set changes.
+1. Fetches the summary part of the page from consensus-health.torproject.org. The page is about 16 MB, but everything Shallot needs is in the first 100 KB, so the download stops there. If the page has not changed since the last check, nothing is downloaded at all.
+2. Parses each section into a snapshot.
+3. Compares the snapshot with the previous one and checks it against the alert thresholds.
+4. Sends a Discord alert for every change, new problem, or recovery.
+5. Saves the snapshot to `shallot_state.json`.
+
+## What you get notified about
+
+| Category | Alert | Severity |
+| --- | --- | --- |
+| `flags` | An authority or the consensus changed its known-flags | Info, or warning if the consensus itself changed |
+| `freshness` | No new consensus for 2 hours / for `STALE_CONSENSUS_HOURS` | Warning / critical |
+| `signatures` | An authority did not sign the consensus; signatures close to the minimum | Warning / critical |
+| `votes` | An authority's vote is missing | Warning |
+| `bwauth` | An authority has no bandwidth measurements; fewer than 3 sources left | Warning / critical |
+| `keys` | An authority signing key is about to expire, or was renewed | Warning, critical within 3 days |
+| `clock` | An authority clock is off by more than `CLOCK_SKEW_WARN_SECONDS` | Warning |
+| `relays` | Running relay count changed by more than `RELAY_CHANGE_WARN_PERCENT` | Warning |
+| `versions` | Recommended versions, authority versions or consensus method changed | Info |
+| `params` | Consensus parameters changed | Info |
+| `watch` | A tracked relay went offline, came back, or changed flags | Critical / recovery / warning |
+
+Use `ALERT_CATEGORIES` to enable only the ones you care about.
+
+## Commands
+
+| Command | Description |
+| --- | --- |
+| `/status` | Overview of the current consensus and any ongoing problems |
+| `/authorities` | Signature, bandwidth scanner, clock, key expiry and version of each authority |
+| `/flags` | Known flags with explanations, and how each authority differs from the consensus |
+| `/history` | The most recent alerts |
+| `/check` | Run a check now instead of waiting for the next one |
+| `/relay <query>` | Look up a relay by nickname, fingerprint or IP address |
+| `/watch add <query>` | Track a relay (up to 25) |
+| `/watch remove <query>` | Stop tracking a relay |
+| `/watch list` | Show tracked relays |
+
+`/watch` is limited to members with the Manage Server permission by default. You can change this in Server Settings → Integrations.
+
+Relay data comes from [Onionoo](https://metrics.torproject.org/onionoo.html), which is updated about once an hour.
 
 ## Requirements
 
@@ -46,9 +85,11 @@ Still in the Developer Portal, under your bot:
 1. Go to "OAuth2" → "URL Generator".
 2. Under "SCOPES", select:
    - `bot`
+   - `applications.commands`
 3. Under "PERMISSIONS", select:
    - `Send Messages`
    - `View Channels`
+   - `Embed Links`
 4. Copy the generated URL at the bottom.
 
 ### 3. Invite Bot to Your Server
@@ -95,12 +136,15 @@ Set values in .env:
 - CHECK_INTERVAL_MINUTES: polling interval, default 10
 - REQUEST_TIMEOUT_SECONDS: HTTP timeout, default 30
 
+Everything else is optional, see [Configuration Reference](#configuration-reference).
+
 ## Discord Permissions
 
 Make sure the bot has at least:
 
 - View Channel
 - Send Messages
+- Embed Links (without it, alerts fall back to plain text)
 
 ## Run the Bot
 
@@ -109,18 +153,17 @@ source .venv/bin/activate
 python bot.py
 ```
 
-On startup, the bot announces monitor activation, initializes a baseline snapshot, then sends alerts only when known-flags data changes.
+On startup, the bot checks the page once and posts a single message with the current state. After that it only posts when something changes.
 
 ### Verify the Bot is Working
 
-After starting the bot, you should see in your Discord channel:
+After starting the bot, you should see one message in your Discord channel titled "🧅 Shallot 監控已啟動" (meaning: "Shallot monitor started"). It shows:
 
-1. **First message**: "監控已啟動，將每 10 分鐘檢查 Tor consensus known-flags。"  
-   (Meaning: "Monitor activated, will check every 10 minutes...")
-2. **Second message**: "已建立初始 baseline，後續若有 known-flags 變更會通知。"  
-   (Meaning: "Initial baseline established, alerts will follow on any changes.")
+- the current consensus time, signature count and relay count
+- any problems that already exist ("目前異常")
+- the enabled alert categories and the available commands
 
-If you see these messages, the bot is running correctly.
+Then type `/status` in the channel. If the bot replies, commands are working too.
 
 **Common issues on startup:**
 
@@ -129,6 +172,9 @@ If you see these messages, the bot is running correctly.
 | Bot appears offline in Discord | Check DISCORD_TOKEN is correct and enabled in Developer Portal |
 | No messages in channel | Verify DISCORD_CHANNEL_ID is correct (must be integer) and bot has Send Messages permission |
 | Timeout errors in logs | Check network connectivity and REQUEST_TIMEOUT_SECONDS value |
+| Slash commands do not show up | Re-invite the bot with the `applications.commands` scope, then restart it |
+| Alerts are plain text instead of cards | Give the bot the Embed Links permission in the channel |
+| Want to start over with a fresh baseline | Stop the bot and delete `shallot_state.json` |
 
 ## tmux Deployment Guide (Recommended)
 
@@ -201,3 +247,17 @@ Use this minimal operator workflow in production.
 | DISCORD_CHANNEL_ID | Yes | - | Channel ID to send alerts |
 | CHECK_INTERVAL_MINUTES | No | 10 | Polling interval in minutes |
 | REQUEST_TIMEOUT_SECONDS | No | 30 | HTTP timeout per check |
+| STATE_FILE | No | shallot_state.json | Where the baseline, watch list and alert history are saved |
+| ALERT_CATEGORIES | No | all | Comma-separated categories to enable, see the table above |
+| MENTION_ROLE_ID | No | - | Role to mention on critical alerts |
+| DAILY_SUMMARY_UTC_HOUR | No | - | Post a daily summary at this hour (0-23, UTC) |
+| STALE_CONSENSUS_HOURS | No | 3 | Consensus age that counts as expired |
+| KEY_EXPIRY_WARN_DAYS | No | 14,7,3,1 | Days before key expiry to send a reminder |
+| CLOCK_SKEW_WARN_SECONDS | No | 5 | Clock skew that triggers an alert |
+| RELAY_CHANGE_WARN_PERCENT | No | 5 | Relay count change between two consensuses that triggers an alert |
+
+## Running the Tests
+
+```bash
+python -m unittest discover -s tests
+```
